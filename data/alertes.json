@@ -4553,5 +4553,32 @@
   "uid": "vinted:11012664357",
   "url": "https://www.vinted.fr/items/11012664357",
   "verifiee": "2026-11-29T12:01:14+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 47,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 19,
+   "marge_pct": 36,
+   "mediane": 98.67,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 258,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-11-29T12:31:35+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/04_02069_LcMnhJJeDadFT1vmeUXd5RpQ/310x430/6360fa4f.webp?s=5068c74c381b5cb9ba510d0c1943a38cfebf61b7",
+  "prix_total": 51.95,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "PSP Sony slim 2008",
+  "uid": "vinted:11015176623",
+  "url": "https://www.vinted.fr/items/11015176623",
+  "verifiee": "2026-11-29T12:31:37+00:00"
  }
 ]

@@ -4454,7 +4454,7 @@
   "titre": "Psp slim 2004",
   "uid": "vinted:11009270284",
   "url": "https://www.vinted.fr/items/11009270284",
-  "verifiee": "2026-11-29T18:31:35+00:00"
+  "verifiee": "2026-11-29T21:01:36+00:00"
  },
  {
   "analyse": {
@@ -4481,7 +4481,7 @@
   "titre": "Psp slim 2000",
   "uid": "vinted:11009156924",
   "url": "https://www.vinted.fr/items/11009156924",
-  "verifiee": "2026-11-29T18:31:38+00:00"
+  "verifiee": "2026-11-29T21:01:38+00:00"
  },
  {
   "analyse": {
@@ -4782,7 +4782,7 @@
   "titre": "Sony PSP 3004 Piano Black – Da riparare / Pezzi di ricambio + Caricabatterie originale UK",
   "uid": "vinted:11022015577",
   "url": "https://www.vinted.fr/items/11022015577",
-  "verifiee": "2026-11-29T18:31:27+00:00"
+  "verifiee": "2026-11-29T21:01:29+00:00"
  },
  {
   "analyse": {
@@ -4802,6 +4802,7 @@
   },
   "date_alerte": "2026-11-29T18:31:21+00:00",
   "etat": "inconnu",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/05_01292_LhxdMEZ9X37mWwrKwA9Jdq1F/310x430/085e5a57.webp?s=700686d733b737d1ef6c0fbb3b586711bfa3d7ce",
   "prix_total": 67.6,
   "recherche": "PSP 3000",
@@ -4809,7 +4810,8 @@
   "titre": "Sony psp 3004 hacké",
   "uid": "vinted:11022034922",
   "url": "https://www.vinted.fr/items/11022034922",
-  "verifiee": "2026-11-29T18:31:29+00:00"
+  "vendue": "2026-11-29T21:01:31+00:00",
+  "verifiee": "2026-11-29T21:01:31+00:00"
  },
  {
   "analyse": {
@@ -4836,7 +4838,7 @@
   "titre": "Sony playStation portable Psp 3000",
   "uid": "vinted:11022397752",
   "url": "https://www.vinted.fr/items/11022397752",
-  "verifiee": "2026-11-29T18:31:32+00:00"
+  "verifiee": "2026-11-29T21:01:34+00:00"
  },
  {
   "analyse": {
@@ -4864,5 +4866,59 @@
   "uid": "vinted:11024628564",
   "url": "https://www.vinted.fr/items/11024628564",
   "verifiee": "2026-11-29T20:31:21+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 42,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 13,
+   "marge_pct": 23,
+   "mediane": 99.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 273,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-11-29T21:01:20+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/03_00dd5_MbwF25S4D7KvqbWoaK4PSnqt/310x430/a2aaecb5.webp?s=c826b0057c2258ef96a5be70c701da035f44b810",
+  "prix_total": 57.2,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "psp 2000",
+  "uid": "vinted:11024643200",
+  "url": "https://www.vinted.fr/items/11024643200",
+  "verifiee": "2026-11-29T21:01:24+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 39,
+   "feu": false,
+   "frais": 13.0,
+   "marge_eur": 12,
+   "marge_pct": 12,
+   "mediane": 162.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 489,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 130.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-11-29T21:01:22+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/05_01d67_MxA7XNhCvzT1az5B2pth7S19/310x430/6c93bada.webp?s=2e441833e56d0e9b86a4bf91a96d8acc6200cb31",
+  "prix_total": 99.2,
+  "recherche": "PS Vita",
+  "source": "vinted",
+  "titre": "PS Vita Konsole",
+  "uid": "vinted:11025132027",
+  "url": "https://www.vinted.fr/items/11025132027",
+  "verifiee": "2026-11-29T21:01:27+00:00"
  }
 ]

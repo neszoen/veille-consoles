@@ -1688,7 +1688,7 @@
   "titre": "PSP-3000/4 Sony",
   "uid": "vinted:10914932018",
   "url": "https://www.vinted.fr/items/10914932018",
-  "verifiee": "2026-11-29T19:31:12+00:00"
+  "verifiee": "2026-11-29T22:01:31+00:00"
  },
  {
   "analyse": {
@@ -1802,7 +1802,7 @@
   "titre": "Sony PSP 3000 Nera",
   "uid": "vinted:10921815277",
   "url": "https://www.vinted.fr/items/10921815277",
-  "verifiee": "2026-11-29T19:31:10+00:00"
+  "verifiee": "2026-11-29T22:01:28+00:00"
  },
  {
   "analyse": {
@@ -2579,7 +2579,7 @@
   "titre": "psp 1004",
   "uid": "vinted:10947166542",
   "url": "https://www.vinted.fr/items/10947166542",
-  "verifiee": "2026-11-29T19:31:27+00:00"
+  "verifiee": "2026-11-29T22:01:45+00:00"
  },
  {
   "analyse": {
@@ -3005,7 +3005,7 @@
   "titre": "console noire PSP-2004 sans batterie et sans chargeur",
   "uid": "vinted:10962542090",
   "url": "https://www.vinted.fr/items/10962542090",
-  "verifiee": "2026-11-29T19:31:15+00:00"
+  "verifiee": "2026-11-29T22:01:33+00:00"
  },
  {
   "analyse": {
@@ -3148,7 +3148,7 @@
   "titre": "PSP 2004",
   "uid": "vinted:10969538526",
   "url": "https://www.vinted.fr/items/10969538526",
-  "verifiee": "2026-11-29T19:31:20+00:00"
+  "verifiee": "2026-11-29T22:01:38+00:00"
  },
  {
   "analyse": {
@@ -3204,7 +3204,7 @@
   "titre": "Psp 1004 fat",
   "uid": "vinted:10970748036",
   "url": "https://www.vinted.fr/items/10970748036",
-  "verifiee": "2026-11-29T19:31:25+00:00"
+  "verifiee": "2026-11-29T22:01:43+00:00"
  },
  {
   "analyse": {
@@ -3347,7 +3347,7 @@
   "titre": "Console Sony PSP 3000 Pearl White (Bianca) - Usata / Da rivedere esteticamente",
   "uid": "vinted:10973337190",
   "url": "https://www.vinted.fr/items/10973337190",
-  "verifiee": "2026-11-29T19:31:17+00:00"
+  "verifiee": "2026-11-29T22:01:36+00:00"
  },
  {
   "analyse": {
@@ -3490,7 +3490,7 @@
   "titre": "Psp slim 3004 + chargeur + housse",
   "uid": "vinted:10979887284",
   "url": "https://www.vinted.fr/items/10979887284",
-  "verifiee": "2026-11-29T19:31:30+00:00"
+  "verifiee": "2026-11-29T22:01:48+00:00"
  },
  {
   "analyse": {
@@ -3971,7 +3971,7 @@
   "titre": "Psp 3000",
   "uid": "vinted:10996942776",
   "url": "https://www.vinted.fr/items/10996942776",
-  "verifiee": "2026-11-29T19:31:22+00:00"
+  "verifiee": "2026-11-29T22:01:41+00:00"
  },
  {
   "analyse": {
@@ -4560,7 +4560,7 @@
   "titre": "Psp 3004 edición exclusiva Hannah Montana leer",
   "uid": "vinted:11012664357",
   "url": "https://www.vinted.fr/items/11012664357",
-  "verifiee": "2026-11-29T19:31:32+00:00"
+  "verifiee": "2026-11-29T22:01:50+00:00"
  },
  {
   "analyse": {
@@ -4701,7 +4701,7 @@
   "titre": "PSP 3000",
   "uid": "vinted:11020334661",
   "url": "https://www.vinted.fr/items/11020334661",
-  "verifiee": "2026-11-29T19:31:08+00:00"
+  "verifiee": "2026-11-29T22:01:26+00:00"
  },
  {
   "analyse": {
@@ -4721,6 +4721,7 @@
   },
   "date_alerte": "2026-11-29T17:31:18+00:00",
   "etat": "fonctionnel",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/05_01d76_YdfQPhLzsL6RTQMe5UwThYyV/310x430/8476bb72.webp?s=98e9d9eb00c25da33ad47a66edd958081d4b6e94",
   "prix_total": 78.2,
   "recherche": "PSP 3000",
@@ -4728,7 +4729,8 @@
   "titre": "PSP 3000",
   "uid": "vinted:11021229880",
   "url": "https://www.vinted.fr/items/11021229880",
-  "verifiee": "2026-11-29T20:01:14+00:00"
+  "vendue": "2026-11-29T22:01:53+00:00",
+  "verifiee": "2026-11-29T22:01:53+00:00"
  },
  {
   "analyse": {
@@ -4920,5 +4922,32 @@
   "uid": "vinted:11025132027",
   "url": "https://www.vinted.fr/items/11025132027",
   "verifiee": "2026-11-29T21:01:27+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 55,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 26,
+   "marge_pct": 58,
+   "mediane": 99.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 274,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-11-29T22:01:21+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/06_00981_qWm9GCXeDMLRQLNoQ46WcVD7/310x430/1cc81f3a.webp?s=74a287b9b36a6457a83209e7ad8e800e1781eba1",
+  "prix_total": 44.6,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "Console Sony PSP 2000 Slim blanche + chargeur – fonctionne sur secteur",
+  "uid": "vinted:11025761396",
+  "url": "https://www.vinted.fr/items/11025761396",
+  "verifiee": "2026-11-29T22:01:23+00:00"
  }
 ]

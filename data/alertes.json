@@ -4524,5 +4524,32 @@
   "titre": "Psp 3000  Paris 75016",
   "uid": "leboncoin:3319742336",
   "url": "https://www.leboncoin.fr/ad/consoles/3319742336"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 46,
+   "feu": true,
+   "frais": 10.5,
+   "marge_eur": 29,
+   "marge_pct": 49,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 341,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-11-29T09:31:09+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/02_01be2_NYycLgovMeZtsdXV8RAJxjes/310x430/77c1ffdb.webp?s=5312b4ea144f42ce6384ac5b74fccb38e3439227",
+  "prix_total": 59.3,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "Psp 3004 edición exclusiva Hannah Montana leer",
+  "uid": "vinted:11012664357",
+  "url": "https://www.vinted.fr/items/11012664357",
+  "verifiee": "2026-11-29T09:31:11+00:00"
  }
 ]

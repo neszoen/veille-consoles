@@ -4554,7 +4554,7 @@
   "titre": "Psp 3004 edición exclusiva Hannah Montana leer",
   "uid": "vinted:11012664357",
   "url": "https://www.vinted.fr/items/11012664357",
-  "verifiee": "2026-11-29T12:01:14+00:00"
+  "verifiee": "2026-11-29T14:31:15+00:00"
  },
  {
   "analyse": {
@@ -4582,5 +4582,32 @@
   "uid": "vinted:11015176623",
   "url": "https://www.vinted.fr/items/11015176623",
   "verifiee": "2026-11-29T12:31:37+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 57,
+   "feu": true,
+   "frais": 10.5,
+   "marge_eur": 42,
+   "marge_pct": 90,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 352,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-11-29T14:31:10+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/04_01cf4_rGcng6e3dzsRkAsshFQvnQFC/310x430/a2480dfd.webp?s=c2bf92b495b04b72b58dfba518d51b2ee9f0780a",
+  "prix_total": 46.7,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "Console Psp 3000 bianca",
+  "uid": "vinted:11017562098",
+  "url": "https://www.vinted.fr/items/11017562098",
+  "verifiee": "2026-11-29T14:31:13+00:00"
  }
 ]

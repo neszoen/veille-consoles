@@ -1199,7 +1199,7 @@
   "titre": "Sony Playstation Portable PSP-3000 White - Read description!",
   "uid": "vinted:10906420942",
   "url": "https://www.vinted.fr/items/10906420942",
-  "verifiee": "2026-11-29T15:01:51+00:00"
+  "verifiee": "2026-11-29T17:31:43+00:00"
  },
  {
   "analyse": {
@@ -3546,7 +3546,7 @@
   "titre": "Psp 3004",
   "uid": "vinted:10982911967",
   "url": "https://www.vinted.fr/items/10982911967",
-  "verifiee": "2026-11-29T15:01:53+00:00"
+  "verifiee": "2026-11-29T17:31:45+00:00"
  },
  {
   "analyse": {
@@ -4083,7 +4083,7 @@
   "titre": "PSP 3000 con 8 juegos",
   "uid": "vinted:10999641882",
   "url": "https://www.vinted.fr/items/10999641882",
-  "verifiee": "2026-11-29T15:01:48+00:00"
+  "verifiee": "2026-11-29T17:31:40+00:00"
  },
  {
   "analyse": {
@@ -4224,7 +4224,7 @@
   "titre": "psp 2004",
   "uid": "vinted:11002168036",
   "url": "https://www.vinted.fr/items/11002168036",
-  "verifiee": "2026-11-29T15:01:46+00:00"
+  "verifiee": "2026-11-29T17:31:38+00:00"
  },
  {
   "analyse": {
@@ -4425,7 +4425,7 @@
   "titre": "Scambio lotto Wii per psp oppure PS vita per foto aggiunte scrivete",
   "uid": "vinted:11008273513",
   "url": "https://www.vinted.fr/items/11008273513",
-  "verifiee": "2026-11-29T15:01:41+00:00"
+  "verifiee": "2026-11-29T17:31:35+00:00"
  },
  {
   "analyse": {
@@ -4585,7 +4585,7 @@
   "titre": "PSP Sony slim 2008",
   "uid": "vinted:11015176623",
   "url": "https://www.vinted.fr/items/11015176623",
-  "verifiee": "2026-11-29T15:01:39+00:00"
+  "verifiee": "2026-11-29T17:31:33+00:00"
  },
  {
   "analyse": {
@@ -4634,6 +4634,7 @@
   },
   "date_alerte": "2026-11-29T15:01:24+00:00",
   "etat": "fonctionnel",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/06_0256d_XCYTqcoYgWUyv4RXs2b1mbLt/310x430/868c349a.webp?s=3a66272cc2bce1c13dd2fa3f2198b6f3cf8609f9",
   "prix_total": 56.15,
   "recherche": "PSP 3000",
@@ -4641,7 +4642,8 @@
   "titre": "Lot Sony PSP-3004 noire + chargeur + 3 jeux – Sans batterie ni cache",
   "uid": "vinted:11018293450",
   "url": "https://www.vinted.fr/items/11018293450",
-  "verifiee": "2026-11-29T15:01:33+00:00"
+  "vendue": "2026-11-29T17:31:28+00:00",
+  "verifiee": "2026-11-29T17:31:28+00:00"
  },
  {
   "analyse": {
@@ -4661,6 +4663,7 @@
   },
   "date_alerte": "2026-11-29T15:01:31+00:00",
   "etat": "inconnu",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/05_00b09_j51dGDaQ958up9K8TfS698Mt/310x430/da33bd9f.webp?s=fe4fbff3a3f1639795fc8eff62d9b62e9987b228",
   "prix_total": 99.2,
   "recherche": "PS Vita",
@@ -4668,7 +4671,8 @@
   "titre": "Sony PS Vita oled",
   "uid": "vinted:11018149270",
   "url": "https://www.vinted.fr/items/11018149270",
-  "verifiee": "2026-11-29T15:01:36+00:00"
+  "vendue": "2026-11-29T17:31:31+00:00",
+  "verifiee": "2026-11-29T17:31:31+00:00"
  },
  {
   "analyse": {
@@ -4696,5 +4700,59 @@
   "uid": "vinted:11020334661",
   "url": "https://www.vinted.fr/items/11020334661",
   "verifiee": "2026-11-29T17:01:23+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 29,
+   "feu": false,
+   "frais": 10.5,
+   "marge_eur": 10,
+   "marge_pct": 13,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 358,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-11-29T17:31:18+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/05_01d76_YdfQPhLzsL6RTQMe5UwThYyV/310x430/8476bb72.webp?s=98e9d9eb00c25da33ad47a66edd958081d4b6e94",
+  "prix_total": 78.2,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "PSP 3000",
+  "uid": "vinted:11021229880",
+  "url": "https://www.vinted.fr/items/11021229880",
+  "verifiee": "2026-11-29T17:31:23+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 29,
+   "feu": false,
+   "frais": 10.5,
+   "marge_eur": 10,
+   "marge_pct": 13,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 360,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-11-29T17:31:21+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/04_02379_AAP9UBXhdhzD1Adff2cy5gfe/310x430/d5eff1ae.webp?s=db360edc336ac63f9b36c6850a694bff316f3f7e",
+  "prix_total": 78.2,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "Psp slim 3004",
+  "uid": "vinted:11020723832",
+  "url": "https://www.vinted.fr/items/11020723832",
+  "verifiee": "2026-11-29T17:31:26+00:00"
  }
 ]

@@ -4784,7 +4784,7 @@
   "titre": "Sony PSP 3004 Piano Black – Da riparare / Pezzi di ricambio + Caricabatterie originale UK",
   "uid": "vinted:11022015577",
   "url": "https://www.vinted.fr/items/11022015577",
-  "verifiee": "2026-11-30T09:31:19+00:00"
+  "verifiee": "2026-11-30T12:01:27+00:00"
  },
  {
   "analyse": {
@@ -4840,7 +4840,7 @@
   "titre": "Sony playStation portable Psp 3000",
   "uid": "vinted:11022397752",
   "url": "https://www.vinted.fr/items/11022397752",
-  "verifiee": "2026-11-30T09:31:21+00:00"
+  "verifiee": "2026-11-30T12:01:30+00:00"
  },
  {
   "analyse": {
@@ -4896,7 +4896,7 @@
   "titre": "psp 2000",
   "uid": "vinted:11024643200",
   "url": "https://www.vinted.fr/items/11024643200",
-  "verifiee": "2026-11-30T09:31:16+00:00"
+  "verifiee": "2026-11-30T12:01:25+00:00"
  },
  {
   "analyse": {
@@ -4955,5 +4955,32 @@
   "url": "https://www.vinted.fr/items/11025761396",
   "vendue": "2026-11-30T00:31:10+00:00",
   "verifiee": "2026-11-30T00:31:10+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 37,
+   "feu": false,
+   "frais": 8.5,
+   "marge_eur": 8,
+   "marge_pct": 13,
+   "mediane": 99.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 278,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-11-30T12:01:20+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/02_00cd7_mWseu8Nvh4yMw9dDvgV2hVaz/310x430/9a816b31.webp?s=1bf30381e8bff44269b9ebdc7903ed1b696d4f8c",
+  "prix_total": 62.45,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "Psp 2004 Nera",
+  "uid": "vinted:11031323399",
+  "url": "https://www.vinted.fr/items/11031323399",
+  "verifiee": "2026-11-30T12:01:22+00:00"
  }
 ]

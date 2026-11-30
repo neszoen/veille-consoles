@@ -4454,7 +4454,7 @@
   "titre": "Psp slim 2004",
   "uid": "vinted:11009270284",
   "url": "https://www.vinted.fr/items/11009270284",
-  "verifiee": "2026-11-30T13:01:16+00:00"
+  "verifiee": "2026-11-30T15:01:25+00:00"
  },
  {
   "analyse": {
@@ -4481,7 +4481,7 @@
   "titre": "Psp slim 2000",
   "uid": "vinted:11009156924",
   "url": "https://www.vinted.fr/items/11009156924",
-  "verifiee": "2026-11-30T13:01:19+00:00"
+  "verifiee": "2026-11-30T15:01:27+00:00"
  },
  {
   "analyse": {
@@ -5009,5 +5009,32 @@
   "uid": "vinted:11032202623",
   "url": "https://www.vinted.fr/items/11032202623",
   "verifiee": "2026-11-30T13:31:13+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 57,
+   "feu": true,
+   "frais": 6.5,
+   "marge_eur": 14,
+   "marge_pct": 37,
+   "mediane": 88.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 334,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 65.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-11-30T15:01:20+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/01_01b21_2i3jPTJuJTmtwMZn81Jr8zPV/310x430/e4d37624.webp?s=b30007ec99c202c8bcf0b659c26488c3ffba1338",
+  "prix_total": 38.3,
+  "recherche": "PSP 1000",
+  "source": "vinted",
+  "titre": "PsP-1000",
+  "uid": "vinted:11033556605",
+  "url": "https://www.vinted.fr/items/11033556605",
+  "verifiee": "2026-11-30T15:01:22+00:00"
  }
 ]

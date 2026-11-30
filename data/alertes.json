@@ -111,7 +111,7 @@
   "titre": "Ds lite menthe",
   "uid": "vinted:10854086719",
   "url": "https://www.vinted.fr/items/10854086719",
-  "verifiee": "2026-11-30T17:01:25+00:00"
+  "verifiee": "2026-11-30T19:31:38+00:00"
  },
  {
   "analyse": {
@@ -341,7 +341,7 @@
   "titre": "Psp e 1004 2a",
   "uid": "vinted:10862758171",
   "url": "https://www.vinted.fr/items/10862758171",
-  "verifiee": "2026-11-30T17:01:30+00:00"
+  "verifiee": "2026-11-30T19:31:43+00:00"
  },
  {
   "analyse": {
@@ -368,7 +368,7 @@
   "titre": "Playstation Ps Vita - Carte mémoire 32 Go",
   "uid": "vinted:10864862572",
   "url": "https://www.vinted.fr/items/10864862572",
-  "verifiee": "2026-11-30T17:01:32+00:00"
+  "verifiee": "2026-11-30T19:31:45+00:00"
  },
  {
   "analyse": {
@@ -1226,7 +1226,7 @@
   "titre": "Sony Psp 2004",
   "uid": "vinted:10906868630",
   "url": "https://www.vinted.fr/items/10906868630",
-  "verifiee": "2026-11-30T17:01:35+00:00"
+  "verifiee": "2026-11-30T19:31:48+00:00"
  },
  {
   "analyse": {
@@ -1887,7 +1887,7 @@
   "titre": "PSP 2004 Nera Funzionante con Memory Stick 4GB e Gioco",
   "uid": "vinted:10923257848",
   "url": "https://www.vinted.fr/items/10923257848",
-  "verifiee": "2026-11-30T17:01:27+00:00"
+  "verifiee": "2026-11-30T19:31:40+00:00"
  },
  {
   "analyse": {
@@ -2204,7 +2204,7 @@
   "titre": "Sony PSP-2004 Nera (Piano Black)  (Senza Batteria)",
   "uid": "vinted:10940405225",
   "url": "https://www.vinted.fr/items/10940405225",
-  "verifiee": "2026-11-30T17:01:37+00:00"
+  "verifiee": "2026-11-30T19:31:50+00:00"
  },
  {
   "analyse": {
@@ -2751,7 +2751,7 @@
   "titre": "Lot psp 2004",
   "uid": "vinted:10955428340",
   "url": "https://www.vinted.fr/items/10955428340",
-  "verifiee": "2026-11-30T17:01:22+00:00"
+  "verifiee": "2026-11-30T19:31:35+00:00"
  },
  {
   "analyse": {
@@ -2978,7 +2978,7 @@
   "titre": "Psp 1004",
   "uid": "vinted:10962375561",
   "url": "https://www.vinted.fr/items/10962375561",
-  "verifiee": "2026-11-30T17:01:20+00:00"
+  "verifiee": "2026-11-30T19:31:32+00:00"
  },
  {
   "analyse": {
@@ -4447,6 +4447,7 @@
   },
   "date_alerte": "2026-11-28T22:31:24+00:00",
   "etat": "inconnu",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/06_02074_xczvVcaMbN1uLjPs1qGgVvZt/310x430/027733e8.webp?s=7c6a6687589e9883e3f8e26276d13a9301a05a67",
   "prix_total": 30.95,
   "recherche": "PSP 2000",
@@ -4454,7 +4455,8 @@
   "titre": "Psp slim 2004",
   "uid": "vinted:11009270284",
   "url": "https://www.vinted.fr/items/11009270284",
-  "verifiee": "2026-11-30T17:31:24+00:00"
+  "vendue": "2026-11-30T19:31:58+00:00",
+  "verifiee": "2026-11-30T19:31:58+00:00"
  },
  {
   "analyse": {
@@ -4981,7 +4983,7 @@
   "titre": "Psp 2004 Nera",
   "uid": "vinted:11031323399",
   "url": "https://www.vinted.fr/items/11031323399",
-  "verifiee": "2026-11-30T17:01:40+00:00"
+  "verifiee": "2026-11-30T19:31:53+00:00"
  },
  {
   "analyse": {
@@ -5030,6 +5032,7 @@
   },
   "date_alerte": "2026-11-30T15:01:20+00:00",
   "etat": "inconnu",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/01_01b21_2i3jPTJuJTmtwMZn81Jr8zPV/310x430/e4d37624.webp?s=b30007ec99c202c8bcf0b659c26488c3ffba1338",
   "prix_total": 38.3,
   "recherche": "PSP 1000",
@@ -5037,7 +5040,8 @@
   "titre": "PsP-1000",
   "uid": "vinted:11033556605",
   "url": "https://www.vinted.fr/items/11033556605",
-  "verifiee": "2026-11-30T17:31:21+00:00"
+  "vendue": "2026-11-30T19:31:56+00:00",
+  "verifiee": "2026-11-30T19:31:56+00:00"
  },
  {
   "analyse": {
@@ -5231,5 +5235,59 @@
   "uid": "vinted:11036251784",
   "url": "https://www.vinted.fr/items/11036251784",
   "verifiee": "2026-11-30T18:32:21+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 47,
+   "feu": true,
+   "frais": 6.5,
+   "marge_eur": 6,
+   "marge_pct": 12,
+   "mediane": 88.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 345,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 65.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-11-30T19:31:22+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/02_02201_LLMgesyzRWhQUUVwP7Vc5zfx/310x430/7cd84568.webp?s=3748a1d0da3a8f96d6a32213bedf1362b33ad0d6",
+  "prix_total": 46.7,
+  "recherche": "PSP 1000",
+  "source": "vinted",
+  "titre": "Sony PSP 1000 preto",
+  "uid": "vinted:11037168359",
+  "url": "https://www.vinted.fr/items/11037168359",
+  "verifiee": "2026-11-30T19:31:27+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 34,
+   "feu": false,
+   "frais": 10.5,
+   "marge_eur": 16,
+   "marge_pct": 21,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 383,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-11-30T19:31:24+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/06_0080d_anhaniUnmYPBQK8rezbVxbDo/310x430/ad319f50.webp?s=b4716d22d49f4f2eec0dd442035370d5eb5a57e3",
+  "prix_total": 72.95,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "Sony PSP 3004",
+  "uid": "vinted:11037120964",
+  "url": "https://www.vinted.fr/items/11037120964",
+  "verifiee": "2026-11-30T19:31:30+00:00"
  }
 ]

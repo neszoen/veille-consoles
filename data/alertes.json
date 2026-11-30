@@ -5173,5 +5173,32 @@
   "uid": "vinted:11034753050",
   "url": "https://www.vinted.fr/items/11034753050",
   "verifiee": "2026-11-30T16:31:30+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 50,
+   "feu": true,
+   "frais": 6.5,
+   "marge_eur": 8,
+   "marge_pct": 18,
+   "mediane": 88.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 341,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 65.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-11-30T18:01:15+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/02_00e1c_FxFqw67XDbrv2LYYWhdkd5Ci/310x430/e8d3067f.webp?s=33ce907b9566e9f7acd6eff2e48e538db9271c03",
+  "prix_total": 44.6,
+  "recherche": "PSP 1000",
+  "source": "vinted",
+  "titre": "PSP white 1000",
+  "uid": "vinted:11036068831",
+  "url": "https://www.vinted.fr/items/11036068831",
+  "verifiee": "2026-11-30T18:01:18+00:00"
  }
 ]

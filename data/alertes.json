@@ -4483,7 +4483,7 @@
   "titre": "Psp slim 2000",
   "uid": "vinted:11009156924",
   "url": "https://www.vinted.fr/items/11009156924",
-  "verifiee": "2026-11-30T17:31:26+00:00"
+  "verifiee": "2026-11-30T20:01:23+00:00"
  },
  {
   "analyse": {
@@ -4703,7 +4703,7 @@
   "titre": "PSP 3000",
   "uid": "vinted:11020334661",
   "url": "https://www.vinted.fr/items/11020334661",
-  "verifiee": "2026-11-30T17:31:29+00:00"
+  "verifiee": "2026-11-30T20:01:25+00:00"
  },
  {
   "analyse": {
@@ -5200,6 +5200,7 @@
   },
   "date_alerte": "2026-11-30T18:01:15+00:00",
   "etat": "fonctionnel",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/02_00e1c_FxFqw67XDbrv2LYYWhdkd5Ci/310x430/e8d3067f.webp?s=33ce907b9566e9f7acd6eff2e48e538db9271c03",
   "prix_total": 44.6,
   "recherche": "PSP 1000",
@@ -5207,7 +5208,8 @@
   "titre": "PSP white 1000",
   "uid": "vinted:11036068831",
   "url": "https://www.vinted.fr/items/11036068831",
-  "verifiee": "2026-11-30T18:01:18+00:00"
+  "vendue": "2026-11-30T20:01:28+00:00",
+  "verifiee": "2026-11-30T20:01:28+00:00"
  },
  {
   "analyse": {

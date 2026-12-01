@@ -1690,7 +1690,7 @@
   "titre": "PSP-3000/4 Sony",
   "uid": "vinted:10914932018",
   "url": "https://www.vinted.fr/items/10914932018",
-  "verifiee": "2026-12-01T20:31:22+00:00"
+  "verifiee": "2026-12-01T23:01:36+00:00"
  },
  {
   "analyse": {
@@ -1804,7 +1804,7 @@
   "titre": "Sony PSP 3000 Nera",
   "uid": "vinted:10921815277",
   "url": "https://www.vinted.fr/items/10921815277",
-  "verifiee": "2026-12-01T20:31:20+00:00"
+  "verifiee": "2026-12-01T23:01:34+00:00"
  },
  {
   "analyse": {
@@ -2581,7 +2581,7 @@
   "titre": "psp 1004",
   "uid": "vinted:10947166542",
   "url": "https://www.vinted.fr/items/10947166542",
-  "verifiee": "2026-12-01T20:31:37+00:00"
+  "verifiee": "2026-12-01T23:01:51+00:00"
  },
  {
   "analyse": {
@@ -3007,7 +3007,7 @@
   "titre": "console noire PSP-2004 sans batterie et sans chargeur",
   "uid": "vinted:10962542090",
   "url": "https://www.vinted.fr/items/10962542090",
-  "verifiee": "2026-12-01T20:31:25+00:00"
+  "verifiee": "2026-12-01T23:01:39+00:00"
  },
  {
   "analyse": {
@@ -3150,7 +3150,7 @@
   "titre": "PSP 2004",
   "uid": "vinted:10969538526",
   "url": "https://www.vinted.fr/items/10969538526",
-  "verifiee": "2026-12-01T20:31:30+00:00"
+  "verifiee": "2026-12-01T23:01:43+00:00"
  },
  {
   "analyse": {
@@ -3206,7 +3206,7 @@
   "titre": "Psp 1004 fat",
   "uid": "vinted:10970748036",
   "url": "https://www.vinted.fr/items/10970748036",
-  "verifiee": "2026-12-01T20:31:35+00:00"
+  "verifiee": "2026-12-01T23:01:48+00:00"
  },
  {
   "analyse": {
@@ -3349,7 +3349,7 @@
   "titre": "Console Sony PSP 3000 Pearl White (Bianca) - Usata / Da rivedere esteticamente",
   "uid": "vinted:10973337190",
   "url": "https://www.vinted.fr/items/10973337190",
-  "verifiee": "2026-12-01T20:31:27+00:00"
+  "verifiee": "2026-12-01T23:01:41+00:00"
  },
  {
   "analyse": {
@@ -3492,7 +3492,7 @@
   "titre": "Psp slim 3004 + chargeur + housse",
   "uid": "vinted:10979887284",
   "url": "https://www.vinted.fr/items/10979887284",
-  "verifiee": "2026-12-01T20:31:40+00:00"
+  "verifiee": "2026-12-01T23:01:53+00:00"
  },
  {
   "analyse": {
@@ -3973,7 +3973,7 @@
   "titre": "Psp 3000",
   "uid": "vinted:10996942776",
   "url": "https://www.vinted.fr/items/10996942776",
-  "verifiee": "2026-12-01T20:31:32+00:00"
+  "verifiee": "2026-12-01T23:01:46+00:00"
  },
  {
   "analyse": {
@@ -5101,7 +5101,7 @@
   "titre": "Psp 2004",
   "uid": "vinted:11034322561",
   "url": "https://www.vinted.fr/items/11034322561",
-  "verifiee": "2026-12-01T20:31:17+00:00"
+  "verifiee": "2026-12-01T23:01:31+00:00"
  },
  {
   "analyse": {
@@ -5414,7 +5414,7 @@
   "titre": "PSP 3000 6.61 ARK-4 cIPL playstation portable",
   "uid": "vinted:11043260223",
   "url": "https://www.vinted.fr/items/11043260223",
-  "verifiee": "2026-12-01T20:31:15+00:00"
+  "verifiee": "2026-12-01T23:01:29+00:00"
  },
  {
   "analyse": {
@@ -5724,5 +5724,59 @@
   "uid": "vinted:11051765193",
   "url": "https://www.vinted.fr/items/11051765193",
   "verifiee": "2026-12-01T21:31:18+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 65,
+   "feu": true,
+   "frais": 6.5,
+   "marge_eur": 22,
+   "marge_pct": 70,
+   "mediane": 88.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 371,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 65.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-01T23:01:21+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/05_00e01_XLCxYhw83JMSA5GqVyENkh2w/310x430/7010e18b.webp?s=d76648a4544f2f83f81a89a5f6c6d820ecf3f860",
+  "prix_total": 30.95,
+  "recherche": "PSP 1000",
+  "source": "vinted",
+  "titre": "PSP-1004",
+  "uid": "vinted:11052856637",
+  "url": "https://www.vinted.fr/items/11052856637",
+  "verifiee": "2026-12-01T23:01:24+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 47,
+   "feu": true,
+   "frais": 6.5,
+   "marge_eur": 6,
+   "marge_pct": 12,
+   "mediane": 88.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 372,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 65.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-01T23:01:22+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/03_00605_Acp7XaK5J1W4kyTfLvNRGA8H/310x430/22918d46.webp?s=35ccee377bd74e9b49bec2927cbb5fec82bbc18f",
+  "prix_total": 46.7,
+  "recherche": "PSP 1000",
+  "source": "vinted",
+  "titre": "Sony PSP-1004 Branca + UMD Go!Explore GPS + Carregador Auto",
+  "uid": "vinted:11052830413",
+  "url": "https://www.vinted.fr/items/11052830413",
+  "verifiee": "2026-12-01T23:01:27+00:00"
  }
 ]

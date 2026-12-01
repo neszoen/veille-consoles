@@ -5347,5 +5347,32 @@
   "uid": "vinted:11039660670",
   "url": "https://www.vinted.fr/items/11039660670",
   "verifiee": "2026-12-01T08:01:53+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 63,
+   "feu": true,
+   "frais": 6.5,
+   "marge_eur": 20,
+   "marge_pct": 59,
+   "mediane": 88.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 349,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 65.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-01T08:31:27+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://www.label-emmaus.co/media/ext/500x500/d1kvfoyrif6wzg.cloudfront.net/assets/images/56/main/6ccd0f946e3492bab6fb27e06ea4ef9f_bc71cf6.jpeg.webp",
+  "prix_total": 33.0,
+  "recherche": "PSP 1000",
+  "source": "label_emmaus",
+  "titre": "PSP blanche modèle 1004 avec accessoires et jeu GTA Vice Cities stories",
+  "uid": "label_emmaus:113572364",
+  "url": "https://www.label-emmaus.co/fr/psp-blanche-modele-1004-avec-accessoires-et-jeu-gta-vice-cities-stories-113572364/",
+  "verifiee": "2026-12-01T08:31:31+00:00"
  }
 ]

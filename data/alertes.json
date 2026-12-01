@@ -5550,5 +5550,32 @@
   "uid": "vinted:11045914029",
   "url": "https://www.vinted.fr/items/11045914029",
   "verifiee": "2026-12-01T14:01:28+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 49,
+   "feu": true,
+   "frais": 10.5,
+   "marge_eur": 32,
+   "marge_pct": 58,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 405,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-01T15:01:21+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/02_01b36_DakydVMFWqrVPPmiyV8LTPcz/310x430/68d677e8.webp?s=e77c5f2ee49afe9c13407e8b6dbdfb727844d2a1",
+  "prix_total": 56.15,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "Sony PSP 3004 Piano Black + Alimentatore e Custodia (Funzionante, no batteria)",
+  "uid": "vinted:11046711677",
+  "url": "https://www.vinted.fr/items/11046711677",
+  "verifiee": "2026-12-01T15:01:23+00:00"
  }
 ]

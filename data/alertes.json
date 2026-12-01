@@ -5374,5 +5374,31 @@
   "uid": "label_emmaus:113572364",
   "url": "https://www.label-emmaus.co/fr/psp-blanche-modele-1004-avec-accessoires-et-jeu-gta-vice-cities-stories-113572364/",
   "verifiee": "2026-12-01T08:31:31+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 35,
+   "feu": false,
+   "frais": 10.5,
+   "marge_eur": 18,
+   "marge_pct": 25,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 395,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-01T10:01:43+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/05_01a40_PQxPAbWRySjk9yt8C64J9pSu/310x430/28312607.webp?s=e8aea31f0f591dd2b75e5ce4fe5fa0904b95f64b",
+  "prix_total": 70.85,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "PSP 3000 6.61 ARK-4 cIPL playstation portable",
+  "uid": "vinted:11043260223",
+  "url": "https://www.vinted.fr/items/11043260223"
  }
 ]

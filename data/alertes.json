@@ -5811,5 +5811,31 @@
   "uid": "vinted:11053756432",
   "url": "https://www.vinted.fr/items/11053756432",
   "verifiee": "2026-12-02T06:01:35+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 53,
+   "feu": true,
+   "frais": 6.5,
+   "marge_eur": 11,
+   "marge_pct": 27,
+   "mediane": 88.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 377,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 65.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-02T07:01:27+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/05_003e4_KiAdd7f56MZVE9fV7zTyhc96/310x430/2aed6c0d.webp?s=2fd1e3ff6808011cd71c94fe219f260425babc3a",
+  "prix_total": 41.45,
+  "recherche": "PSP 1000",
+  "source": "vinted",
+  "titre": "PSP 1004",
+  "uid": "vinted:11055061718",
+  "url": "https://www.vinted.fr/items/11055061718"
  }
 ]

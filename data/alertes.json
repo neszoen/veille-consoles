@@ -6034,5 +6034,57 @@
   "titre": "Console Sony PSP 3004 Slim & Lite Piano Black - Da Riparare / Ricambi (Si accende), marque: Sony, état: Très bon état",
   "uid": "vinted:11065438012",
   "url": "https://www.vinted.fr/items/11065438012"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 58,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 29,
+   "marge_pct": 70,
+   "mediane": 99.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 337,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-02T23:01:22+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/05_01845_iDfkmFFuJFiZvmTxpMR6zz4d/310x430/9c7c5fe8.webp?s=704ee777ea369b53c48a1ad7246f67745168f093",
+  "prix_total": 41.45,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "Consola Sony PSP-2004 Negra, marque: Sony, état: Bon état",
+  "uid": "vinted:11065851160",
+  "url": "https://www.vinted.fr/items/11065851160"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 38,
+   "feu": false,
+   "frais": 10.5,
+   "marge_eur": 21,
+   "marge_pct": 31,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 446,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-02T23:01:24+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/03_00c05_ndq7KrU3kxNRsZUDjQxKNtja/310x430/e9b4e2b0.webp?s=fb0b2aebf42248815b3fd6c91d65e127d364c1c1",
+  "prix_total": 67.6,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "Sony PSP-3004 Nera + Alimentatore – Perfettamente Funzionante, marque: PlayStation, état: Très bon état",
+  "uid": "vinted:11065709921",
+  "url": "https://www.vinted.fr/items/11065709921"
  }
 ]

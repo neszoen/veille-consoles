@@ -6008,5 +6008,31 @@
   "uid": "vinted:11064998060",
   "url": "https://www.vinted.fr/items/11064998060",
   "verifiee": "2026-12-02T21:31:20+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 62,
+   "feu": true,
+   "frais": 10.5,
+   "marge_eur": 32,
+   "marge_pct": 77,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": false,
+   "nb_historique": 446,
+   "pieces": 15.0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-02T22:31:24+00:00",
+  "etat": "hs",
+  "photo": "https://images1.vinted.net/t/03_0168e_CnYghyqhyX1YBmsifWn4kjK6/310x430/b0b0edb9.webp?s=cc7d68b88c8142907cf0ee3be276954b9e1ff711",
+  "prix_total": 41.45,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "Console Sony PSP 3004 Slim & Lite Piano Black - Da Riparare / Ricambi (Si accende), marque: Sony, état: Très bon état",
+  "uid": "vinted:11065438012",
+  "url": "https://www.vinted.fr/items/11065438012"
  }
 ]

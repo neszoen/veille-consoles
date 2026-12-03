@@ -6215,5 +6215,31 @@
   "uid": "vinted:11071510273",
   "url": "https://www.vinted.fr/items/11071510273",
   "verifiee": "2026-12-03T14:01:32+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 53,
+   "feu": true,
+   "frais": 10.5,
+   "marge_eur": 37,
+   "marge_pct": 70,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 457,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-03T15:01:31+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/05_003a4_8g4r62zHkiCNa7ZQ1wjZU5NP/310x430/ddf7271a.webp?s=bfe0c576cbf83781177185b091971ef3900c9ae4",
+  "prix_total": 51.95,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "Custom PSP Modding & Makeover Service (PSP 1000 / 2000 / 3000), marque: PlayStation, état: Très bon état",
+  "uid": "vinted:11072196726",
+  "url": "https://www.vinted.fr/items/11072196726"
  }
 ]

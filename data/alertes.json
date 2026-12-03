@@ -111,7 +111,7 @@
   "titre": "Ds lite menthe",
   "uid": "vinted:10854086719",
   "url": "https://www.vinted.fr/items/10854086719",
-  "verifiee": "2026-12-03T10:01:44+00:00"
+  "verifiee": "2026-12-03T12:31:40+00:00"
  },
  {
   "analyse": {
@@ -341,7 +341,7 @@
   "titre": "Psp e 1004 2a",
   "uid": "vinted:10862758171",
   "url": "https://www.vinted.fr/items/10862758171",
-  "verifiee": "2026-12-03T10:01:50+00:00"
+  "verifiee": "2026-12-03T12:31:45+00:00"
  },
  {
   "analyse": {
@@ -1203,7 +1203,7 @@
   "titre": "Sony Playstation Portable PSP-3000 White - Read description!",
   "uid": "vinted:10906420942",
   "url": "https://www.vinted.fr/items/10906420942",
-  "verifiee": "2026-12-03T10:01:39+00:00"
+  "verifiee": "2026-12-03T12:31:34+00:00"
  },
  {
   "analyse": {
@@ -1230,7 +1230,7 @@
   "titre": "Sony Psp 2004",
   "uid": "vinted:10906868630",
   "url": "https://www.vinted.fr/items/10906868630",
-  "verifiee": "2026-12-03T10:01:54+00:00"
+  "verifiee": "2026-12-03T12:31:47+00:00"
  },
  {
   "analyse": {
@@ -1891,7 +1891,7 @@
   "titre": "PSP 2004 Nera Funzionante con Memory Stick 4GB e Gioco",
   "uid": "vinted:10923257848",
   "url": "https://www.vinted.fr/items/10923257848",
-  "verifiee": "2026-12-03T10:01:47+00:00"
+  "verifiee": "2026-12-03T12:31:42+00:00"
  },
  {
   "analyse": {
@@ -3552,7 +3552,7 @@
   "titre": "Psp 3004",
   "uid": "vinted:10982911967",
   "url": "https://www.vinted.fr/items/10982911967",
-  "verifiee": "2026-12-03T10:01:56+00:00"
+  "verifiee": "2026-12-03T12:31:50+00:00"
  },
  {
   "analyse": {
@@ -4236,7 +4236,7 @@
   "titre": "psp 2004",
   "uid": "vinted:11002168036",
   "url": "https://www.vinted.fr/items/11002168036",
-  "verifiee": "2026-12-03T10:01:37+00:00"
+  "verifiee": "2026-12-03T12:31:31+00:00"
  },
  {
   "analyse": {
@@ -4437,7 +4437,7 @@
   "titre": "Scambio lotto Wii per psp oppure PS vita per foto aggiunte scrivete",
   "uid": "vinted:11008273513",
   "url": "https://www.vinted.fr/items/11008273513",
-  "verifiee": "2026-12-03T10:01:35+00:00"
+  "verifiee": "2026-12-03T12:31:29+00:00"
  },
  {
   "analyse": {
@@ -4601,7 +4601,7 @@
   "titre": "PSP Sony slim 2008",
   "uid": "vinted:11015176623",
   "url": "https://www.vinted.fr/items/11015176623",
-  "verifiee": "2026-12-03T10:01:32+00:00"
+  "verifiee": "2026-12-03T12:31:26+00:00"
  },
  {
   "analyse": {
@@ -4771,7 +4771,7 @@
   "titre": "Psp slim 3004",
   "uid": "vinted:11020723832",
   "url": "https://www.vinted.fr/items/11020723832",
-  "verifiee": "2026-12-03T10:01:30+00:00"
+  "verifiee": "2026-12-03T12:31:24+00:00"
  },
  {
   "analyse": {
@@ -5254,7 +5254,7 @@
   "titre": "PS Vita",
   "uid": "vinted:11036251784",
   "url": "https://www.vinted.fr/items/11036251784",
-  "verifiee": "2026-12-03T10:01:42+00:00"
+  "verifiee": "2026-12-03T12:31:37+00:00"
  },
  {
   "analyse": {
@@ -5878,7 +5878,7 @@
   "titre": "Psp 3004 edición Hannah Montana",
   "uid": "vinted:11056373980",
   "url": "https://www.vinted.fr/items/11056373980",
-  "verifiee": "2026-12-03T10:01:59+00:00"
+  "verifiee": "2026-12-03T12:31:52+00:00"
  },
  {
   "analyse": {
@@ -5905,7 +5905,7 @@
   "titre": "Sony psp 3000.",
   "uid": "vinted:11056474408",
   "url": "https://www.vinted.fr/items/11056474408",
-  "verifiee": "2026-12-03T10:31:18+00:00"
+  "verifiee": "2026-12-03T12:31:55+00:00"
  },
  {
   "analyse": {
@@ -6159,5 +6159,32 @@
   "url": "https://www.vinted.fr/items/11067383780",
   "vendue": "2026-12-03T06:31:19+00:00",
   "verifiee": "2026-12-03T06:31:19+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 42,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 13,
+   "marge_pct": 23,
+   "mediane": 99.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 347,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-03T12:31:19+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/06_01813_xFVG4ygJYQrXctgHabFcHFzY/310x430/de7073b7.webp?s=35ad201e2fe79b62010b88b85f618a8246da11ce",
+  "prix_total": 57.2,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "Sony Psp slim & lite, marque: Sony, état: Bon état",
+  "uid": "vinted:11070416714",
+  "url": "https://www.vinted.fr/items/11070416714",
+  "verifiee": "2026-12-03T12:31:21+00:00"
  }
 ]

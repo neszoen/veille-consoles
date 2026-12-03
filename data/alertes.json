@@ -6069,7 +6069,7 @@
   "titre": "Consola Sony PSP-2004 Negra, marque: Sony, état: Bon état",
   "uid": "vinted:11065851160",
   "url": "https://www.vinted.fr/items/11065851160",
-  "verifiee": "2026-12-03T02:01:18+00:00"
+  "verifiee": "2026-12-03T04:01:27+00:00"
  },
  {
   "analyse": {
@@ -6096,7 +6096,7 @@
   "titre": "Sony PSP-3004 Nera + Alimentatore – Perfettamente Funzionante, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11065709921",
   "url": "https://www.vinted.fr/items/11065709921",
-  "verifiee": "2026-12-03T02:01:20+00:00"
+  "verifiee": "2026-12-03T04:01:30+00:00"
  },
  {
   "analyse": {
@@ -6124,5 +6124,32 @@
   "uid": "vinted:11065913481",
   "url": "https://www.vinted.fr/items/11065913481",
   "verifiee": "2026-12-03T02:01:23+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 42,
+   "feu": true,
+   "frais": 13.0,
+   "marge_eur": 17,
+   "marge_pct": 18,
+   "mediane": 162.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 491,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 130.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-03T04:01:22+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/01_01db7_wDAv2hPHcnxQqSpekf6Pd1yN/310x430/0668d119.webp?s=d0d17443c33b12f2e6d1a3cb5fd3379612124b99",
+  "prix_total": 93.95,
+  "recherche": "PS Vita",
+  "source": "vinted",
+  "titre": "Consola portátil Sony ps vita slim pch-2000 preta, marque: Sony, état: Très bon état",
+  "uid": "vinted:11067383780",
+  "url": "https://www.vinted.fr/items/11067383780",
+  "verifiee": "2026-12-03T04:01:25+00:00"
  }
 ]

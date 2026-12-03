@@ -111,7 +111,7 @@
   "titre": "Ds lite menthe",
   "uid": "vinted:10854086719",
   "url": "https://www.vinted.fr/items/10854086719",
-  "verifiee": "2026-12-03T15:31:45+00:00"
+  "verifiee": "2026-12-03T17:32:16+00:00"
  },
  {
   "analyse": {
@@ -1203,7 +1203,7 @@
   "titre": "Sony Playstation Portable PSP-3000 White - Read description!",
   "uid": "vinted:10906420942",
   "url": "https://www.vinted.fr/items/10906420942",
-  "verifiee": "2026-12-03T15:31:40+00:00"
+  "verifiee": "2026-12-03T17:32:11+00:00"
  },
  {
   "analyse": {
@@ -4236,7 +4236,7 @@
   "titre": "psp 2004",
   "uid": "vinted:11002168036",
   "url": "https://www.vinted.fr/items/11002168036",
-  "verifiee": "2026-12-03T15:31:37+00:00"
+  "verifiee": "2026-12-03T17:32:09+00:00"
  },
  {
   "analyse": {
@@ -4437,7 +4437,7 @@
   "titre": "Scambio lotto Wii per psp oppure PS vita per foto aggiunte scrivete",
   "uid": "vinted:11008273513",
   "url": "https://www.vinted.fr/items/11008273513",
-  "verifiee": "2026-12-03T15:31:34+00:00"
+  "verifiee": "2026-12-03T17:32:06+00:00"
  },
  {
   "analyse": {
@@ -4601,7 +4601,7 @@
   "titre": "PSP Sony slim 2008",
   "uid": "vinted:11015176623",
   "url": "https://www.vinted.fr/items/11015176623",
-  "verifiee": "2026-12-03T15:31:32+00:00"
+  "verifiee": "2026-12-03T17:32:04+00:00"
  },
  {
   "analyse": {
@@ -4771,7 +4771,7 @@
   "titre": "Psp slim 3004",
   "uid": "vinted:11020723832",
   "url": "https://www.vinted.fr/items/11020723832",
-  "verifiee": "2026-12-03T15:31:29+00:00"
+  "verifiee": "2026-12-03T17:32:01+00:00"
  },
  {
   "analyse": {
@@ -5254,7 +5254,7 @@
   "titre": "PS Vita",
   "uid": "vinted:11036251784",
   "url": "https://www.vinted.fr/items/11036251784",
-  "verifiee": "2026-12-03T15:31:42+00:00"
+  "verifiee": "2026-12-03T17:32:14+00:00"
  },
  {
   "analyse": {
@@ -6187,7 +6187,7 @@
   "titre": "Sony Psp slim & lite, marque: Sony, état: Bon état",
   "uid": "vinted:11070416714",
   "url": "https://www.vinted.fr/items/11070416714",
-  "verifiee": "2026-12-03T15:31:27+00:00"
+  "verifiee": "2026-12-03T17:31:59+00:00"
  },
  {
   "analyse": {
@@ -6243,7 +6243,7 @@
   "titre": "Custom PSP Modding & Makeover Service (PSP 1000 / 2000 / 3000), marque: PlayStation, état: Très bon état",
   "uid": "vinted:11072196726",
   "url": "https://www.vinted.fr/items/11072196726",
-  "verifiee": "2026-12-03T15:31:22+00:00"
+  "verifiee": "2026-12-03T17:31:54+00:00"
  },
  {
   "analyse": {
@@ -6270,6 +6270,60 @@
   "titre": "Sony PSP 3004 Piano Black, marque: Sony, état: Bon état",
   "uid": "vinted:11072678384",
   "url": "https://www.vinted.fr/items/11072678384",
-  "verifiee": "2026-12-03T15:31:25+00:00"
+  "verifiee": "2026-12-03T17:31:56+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 74,
+   "feu": true,
+   "frais": 13.0,
+   "marge_eur": 70,
+   "marge_pct": 168,
+   "mediane": 162.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 493,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 130.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-03T17:31:44+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/06_01d0b_NjmkNTbpir5EWtJejTq32Jr3/310x430/fa9aaa97.webp?s=8a5c1dc2a686c2cc66107861b69f35ac28c7918d",
+  "prix_total": 41.45,
+  "recherche": "PS Vita",
+  "source": "vinted",
+  "titre": "Ps vita slim ( consola de juegos ), marque: PlayStation, état: Bon état",
+  "uid": "vinted:11074094687",
+  "url": "https://www.vinted.fr/items/11074094687",
+  "verifiee": "2026-12-03T17:31:49+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 42,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 13,
+   "marge_pct": 23,
+   "mediane": 99.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 350,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-03T17:31:46+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/05_01e71_zHhpxmbTFCSZ7335AYDLQzxw/310x430/770dcbf6.webp?s=d4ce10c3138792126ef5b0029178bd31f8109bf5",
+  "prix_total": 57.2,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "Console Sony PSP 2004 Noire + Chargeur, Housse & Jeux Rétro, marque: PlayStation, état: Bon état",
+  "uid": "vinted:11074148069",
+  "url": "https://www.vinted.fr/items/11074148069",
+  "verifiee": "2026-12-03T17:31:51+00:00"
  }
 ]

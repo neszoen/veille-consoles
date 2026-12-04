@@ -6418,5 +6418,32 @@
   "uid": "vinted:11078032162",
   "url": "https://www.vinted.fr/items/11078032162",
   "verifiee": "2026-12-04T01:02:25+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 53,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 24,
+   "marge_pct": 51,
+   "mediane": 99.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 360,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-04T02:31:13+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/04_0169f_hUPPEuAFriDtSibTiAZT5tmX/310x430/bae445e3.webp?s=55d2404a3bd85af48fc48bffe4cccbf5c1c88324",
+  "prix_total": 46.7,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "playstation psp 2004, marque: PlayStation, état: Satisfaisant",
+  "uid": "vinted:11079101793",
+  "url": "https://www.vinted.fr/items/11079101793",
+  "verifiee": "2026-12-04T02:31:16+00:00"
  }
 ]

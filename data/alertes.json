@@ -6640,5 +6640,83 @@
   "uid": "vinted:11084333814",
   "url": "https://www.vinted.fr/items/11084333814",
   "verifiee": "2026-12-04T15:01:37+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 48,
+   "feu": true,
+   "frais": 10.5,
+   "marge_eur": 31,
+   "marge_pct": 55,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 474,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-04T15:31:29+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/03_0061b_RwuLnxVabYsxLG4sVFLBg9XL/310x430/55f0045f.webp?s=c0fbae041fc30896c19d0e5e31f4684887274245",
+  "prix_total": 57.2,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "Sony psp 3000 + gta city, marque: Sony, état: Bon état",
+  "uid": "vinted:11084417156",
+  "url": "https://www.vinted.fr/items/11084417156"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 42,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 13,
+   "marge_pct": 23,
+   "mediane": 99.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 365,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-04T15:31:32+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/01_00272_NyNywckLd6XBmdkREb1XPMzq/310x430/782f03e3.webp?s=0a7f473166f197616b1c9de3ac2559f8de11bd7a",
+  "prix_total": 57.2,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "psp 2000, marque: Sony, état: Bon état",
+  "uid": "vinted:11084604228",
+  "url": "https://www.vinted.fr/items/11084604228"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 42,
+   "feu": true,
+   "frais": 13.0,
+   "marge_eur": 17,
+   "marge_pct": 18,
+   "mediane": 162.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 494,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 130.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-04T15:31:33+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/04_020a0_4U2T5szRaRPiQSG6C9YXAbiH/310x430/79989f84.webp?s=90c51d6fa7f1948f37384900a09a6fc7c63039c9",
+  "prix_total": 93.95,
+  "recherche": "PS Vita",
+  "source": "vinted",
+  "titre": "Lotto 2 Console Sony: PS Vita e PSP (Ricambi), marque: PlayStation, état: Satisfaisant",
+  "uid": "vinted:11084585268",
+  "url": "https://www.vinted.fr/items/11084585268"
  }
 ]

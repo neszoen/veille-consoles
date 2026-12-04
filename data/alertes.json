@@ -3011,7 +3011,7 @@
   "titre": "console noire PSP-2004 sans batterie et sans chargeur",
   "uid": "vinted:10962542090",
   "url": "https://www.vinted.fr/items/10962542090",
-  "verifiee": "2026-12-04T20:31:24+00:00"
+  "verifiee": "2026-12-04T23:01:21+00:00"
  },
  {
   "analyse": {
@@ -4800,7 +4800,7 @@
   "titre": "Sony PSP 3004 Piano Black – Da riparare / Pezzi di ricambio + Caricabatterie originale UK",
   "uid": "vinted:11022015577",
   "url": "https://www.vinted.fr/items/11022015577",
-  "verifiee": "2026-12-04T20:31:34+00:00"
+  "verifiee": "2026-12-04T23:01:31+00:00"
  },
  {
   "analyse": {
@@ -5542,7 +5542,7 @@
   "titre": "PSP 1000 Sony (leggi descrizione)",
   "uid": "vinted:11045338948",
   "url": "https://www.vinted.fr/items/11045338948",
-  "verifiee": "2026-12-04T20:31:31+00:00"
+  "verifiee": "2026-12-04T23:01:28+00:00"
  },
  {
   "analyse": {
@@ -6112,7 +6112,7 @@
   "titre": "Sony PSP-3004 Nera + Alimentatore – Perfettamente Funzionante, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11065709921",
   "url": "https://www.vinted.fr/items/11065709921",
-  "verifiee": "2026-12-04T20:31:26+00:00"
+  "verifiee": "2026-12-04T23:01:23+00:00"
  },
  {
   "analyse": {
@@ -6139,7 +6139,7 @@
   "titre": "PSP Sony PlayStation Portable 3004 – Noire, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11065913481",
   "url": "https://www.vinted.fr/items/11065913481",
-  "verifiee": "2026-12-04T20:31:29+00:00"
+  "verifiee": "2026-12-04T23:01:26+00:00"
  },
  {
   "analyse": {
@@ -6841,6 +6841,7 @@
   },
   "date_alerte": "2026-12-04T20:31:19+00:00",
   "etat": "fonctionnel",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/05_01f8e_uiqf2PSXZ5HV5BwShubFQG2Z/310x430/e8a294c2.webp?s=27a78e78e46801a6a44ec8c22dfaef93d0cf1ff7",
   "prix_total": 41.45,
   "recherche": "PSP 1000",
@@ -6848,6 +6849,7 @@
   "titre": "PSP 1004 blanche, marque: PlayStation, état: Bon état",
   "uid": "vinted:11088129873",
   "url": "https://www.vinted.fr/items/11088129873",
-  "verifiee": "2026-12-04T20:31:22+00:00"
+  "vendue": "2026-12-04T23:01:18+00:00",
+  "verifiee": "2026-12-04T23:01:18+00:00"
  }
 ]

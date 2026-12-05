@@ -111,7 +111,7 @@
   "titre": "Ds lite menthe",
   "uid": "vinted:10854086719",
   "url": "https://www.vinted.fr/items/10854086719",
-  "verifiee": "2026-12-05T00:01:22+00:00"
+  "verifiee": "2026-12-05T02:31:22+00:00"
  },
  {
   "analyse": {
@@ -341,7 +341,7 @@
   "titre": "Psp e 1004 2a",
   "uid": "vinted:10862758171",
   "url": "https://www.vinted.fr/items/10862758171",
-  "verifiee": "2026-12-05T00:01:27+00:00"
+  "verifiee": "2026-12-05T02:31:27+00:00"
  },
  {
   "analyse": {
@@ -1203,7 +1203,7 @@
   "titre": "Sony Playstation Portable PSP-3000 White - Read description!",
   "uid": "vinted:10906420942",
   "url": "https://www.vinted.fr/items/10906420942",
-  "verifiee": "2026-12-05T00:01:17+00:00"
+  "verifiee": "2026-12-05T02:31:18+00:00"
  },
  {
   "analyse": {
@@ -1230,7 +1230,7 @@
   "titre": "Sony Psp 2004",
   "uid": "vinted:10906868630",
   "url": "https://www.vinted.fr/items/10906868630",
-  "verifiee": "2026-12-05T00:01:29+00:00"
+  "verifiee": "2026-12-05T02:31:30+00:00"
  },
  {
   "analyse": {
@@ -1891,7 +1891,7 @@
   "titre": "PSP 2004 Nera Funzionante con Memory Stick 4GB e Gioco",
   "uid": "vinted:10923257848",
   "url": "https://www.vinted.fr/items/10923257848",
-  "verifiee": "2026-12-05T00:01:24+00:00"
+  "verifiee": "2026-12-05T02:31:25+00:00"
  },
  {
   "analyse": {
@@ -2208,7 +2208,7 @@
   "titre": "Sony PSP-2004 Nera (Piano Black)  (Senza Batteria)",
   "uid": "vinted:10940405225",
   "url": "https://www.vinted.fr/items/10940405225",
-  "verifiee": "2026-12-05T00:01:41+00:00"
+  "verifiee": "2026-12-05T02:31:42+00:00"
  },
  {
   "analyse": {
@@ -2583,7 +2583,7 @@
   "titre": "psp 1004",
   "uid": "vinted:10947166542",
   "url": "https://www.vinted.fr/items/10947166542",
-  "verifiee": "2026-12-05T00:01:46+00:00"
+  "verifiee": "2026-12-05T02:31:46+00:00"
  },
  {
   "analyse": {
@@ -3154,7 +3154,7 @@
   "titre": "PSP 2004",
   "uid": "vinted:10969538526",
   "url": "https://www.vinted.fr/items/10969538526",
-  "verifiee": "2026-12-05T00:01:34+00:00"
+  "verifiee": "2026-12-05T02:31:34+00:00"
  },
  {
   "analyse": {
@@ -3210,7 +3210,7 @@
   "titre": "Psp 1004 fat",
   "uid": "vinted:10970748036",
   "url": "https://www.vinted.fr/items/10970748036",
-  "verifiee": "2026-12-05T00:01:39+00:00"
+  "verifiee": "2026-12-05T02:31:39+00:00"
  },
  {
   "analyse": {
@@ -3353,7 +3353,7 @@
   "titre": "Console Sony PSP 3000 Pearl White (Bianca) - Usata / Da rivedere esteticamente",
   "uid": "vinted:10973337190",
   "url": "https://www.vinted.fr/items/10973337190",
-  "verifiee": "2026-12-05T00:01:36+00:00"
+  "verifiee": "2026-12-05T02:31:37+00:00"
  },
  {
   "analyse": {
@@ -3552,7 +3552,7 @@
   "titre": "Psp 3004",
   "uid": "vinted:10982911967",
   "url": "https://www.vinted.fr/items/10982911967",
-  "verifiee": "2026-12-05T00:01:31+00:00"
+  "verifiee": "2026-12-05T02:31:32+00:00"
  },
  {
   "analyse": {
@@ -4999,7 +4999,7 @@
   "titre": "Psp 2004 Nera",
   "uid": "vinted:11031323399",
   "url": "https://www.vinted.fr/items/11031323399",
-  "verifiee": "2026-12-05T00:01:43+00:00"
+  "verifiee": "2026-12-05T02:31:44+00:00"
  },
  {
   "analyse": {
@@ -5256,7 +5256,7 @@
   "titre": "PS Vita",
   "uid": "vinted:11036251784",
   "url": "https://www.vinted.fr/items/11036251784",
-  "verifiee": "2026-12-05T00:01:19+00:00"
+  "verifiee": "2026-12-05T02:31:20+00:00"
  },
  {
   "analyse": {
@@ -6851,5 +6851,32 @@
   "url": "https://www.vinted.fr/items/11088129873",
   "vendue": "2026-12-04T23:01:18+00:00",
   "verifiee": "2026-12-04T23:01:18+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 64,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 34,
+   "marge_pct": 95,
+   "mediane": 99.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 372,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-05T02:31:13+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/05_02058_PYUKu6FqyierpYZkLqQfNbGX/310x430/cc77b569.webp?s=47c7c4d65df4be356303263fac87a64f2bbfaae2",
+  "prix_total": 36.2,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "PSP 2000 sin batería, marque: Sony, état: Satisfaisant",
+  "uid": "vinted:11090709607",
+  "url": "https://www.vinted.fr/items/11090709607",
+  "verifiee": "2026-12-05T02:31:15+00:00"
  }
 ]

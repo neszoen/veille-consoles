@@ -7226,5 +7226,31 @@
   "url": "https://www.vinted.fr/items/11099251136",
   "vendue": "2026-12-05T20:49:58+00:00",
   "verifiee": "2026-12-05T20:49:58+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 75,
+   "feu": true,
+   "frais": 13.0,
+   "marge_eur": 70,
+   "marge_pct": 168,
+   "mediane": 162.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 494,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 130.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-06T00:31:26+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/05_00ce1_Su1KAZBLxVcm7WcPcU9uCqvQ/310x430/24c9eca7.webp?s=c2183c9773f7ef04eec8a13604b73718fc627e18",
+  "prix_total": 41.35,
+  "recherche": "PS Vita",
+  "source": "vinted",
+  "titre": "8 juegos + tarjeta 8gb ps vita, marque: Sony, état: Très bon état",
+  "uid": "vinted:11103287969",
+  "url": "https://www.vinted.fr/items/11103287969"
  }
 ]

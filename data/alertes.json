@@ -7558,5 +7558,32 @@
   "uid": "vinted:11113899809",
   "url": "https://www.vinted.fr/items/11113899809",
   "verifiee": "2026-12-06T18:31:16+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 77,
+   "feu": true,
+   "frais": 6.5,
+   "marge_eur": 32,
+   "marge_pct": 157,
+   "mediane": 88.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 478,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 65.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-06T19:31:14+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/06_0049f_Ld9RMX9fb2dXc9RVRqFNFxd4/310x430/33c24c7b.webp?s=f7fab3eeccea4033923831733e7f1289dcb7e6e4",
+  "prix_total": 20.45,
+  "recherche": "PSP 1000",
+  "source": "vinted",
+  "titre": "Piezas de PSP 1000 negra, marque: PlayStation, état: Neuf avec étiquette",
+  "uid": "vinted:11115377014",
+  "url": "https://www.vinted.fr/items/11115377014",
+  "verifiee": "2026-12-06T19:31:17+00:00"
  }
 ]

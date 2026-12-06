@@ -1692,7 +1692,7 @@
   "titre": "PSP-3000/4 Sony",
   "uid": "vinted:10914932018",
   "url": "https://www.vinted.fr/items/10914932018",
-  "verifiee": "2026-12-06T00:01:18+00:00"
+  "verifiee": "2026-12-06T02:14:42+00:00"
  },
  {
   "analyse": {
@@ -1806,7 +1806,7 @@
   "titre": "Sony PSP 3000 Nera",
   "uid": "vinted:10921815277",
   "url": "https://www.vinted.fr/items/10921815277",
-  "verifiee": "2026-12-05T23:01:50+00:00"
+  "verifiee": "2026-12-06T02:14:39+00:00"
  },
  {
   "analyse": {
@@ -3011,7 +3011,7 @@
   "titre": "console noire PSP-2004 sans batterie et sans chargeur",
   "uid": "vinted:10962542090",
   "url": "https://www.vinted.fr/items/10962542090",
-  "verifiee": "2026-12-06T00:01:23+00:00"
+  "verifiee": "2026-12-06T02:14:47+00:00"
  },
  {
   "analyse": {
@@ -3496,7 +3496,7 @@
   "titre": "Psp slim 3004 + chargeur + housse",
   "uid": "vinted:10979887284",
   "url": "https://www.vinted.fr/items/10979887284",
-  "verifiee": "2026-12-05T23:01:37+00:00"
+  "verifiee": "2026-12-06T02:14:27+00:00"
  },
  {
   "analyse": {
@@ -5117,7 +5117,7 @@
   "titre": "Psp 2004",
   "uid": "vinted:11034322561",
   "url": "https://www.vinted.fr/items/11034322561",
-  "verifiee": "2026-12-05T23:01:47+00:00"
+  "verifiee": "2026-12-06T02:14:37+00:00"
  },
  {
   "analyse": {
@@ -5776,7 +5776,7 @@
   "titre": "PSP-1004",
   "uid": "vinted:11052856637",
   "url": "https://www.vinted.fr/items/11052856637",
-  "verifiee": "2026-12-05T23:01:45+00:00"
+  "verifiee": "2026-12-06T02:14:35+00:00"
  },
  {
   "analyse": {
@@ -6116,7 +6116,7 @@
   "titre": "Sony PSP-3004 Nera + Alimentatore – Perfettamente Funzionante, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11065709921",
   "url": "https://www.vinted.fr/items/11065709921",
-  "verifiee": "2026-12-06T00:01:28+00:00"
+  "verifiee": "2026-12-06T02:14:52+00:00"
  },
  {
   "analyse": {
@@ -6143,7 +6143,7 @@
   "titre": "PSP Sony PlayStation Portable 3004 – Noire, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11065913481",
   "url": "https://www.vinted.fr/items/11065913481",
-  "verifiee": "2026-12-06T00:01:33+00:00"
+  "verifiee": "2026-12-06T02:14:57+00:00"
  },
  {
   "analyse": {
@@ -6454,7 +6454,7 @@
   "titre": "playstation psp 2004, marque: PlayStation, état: Satisfaisant",
   "uid": "vinted:11079101793",
   "url": "https://www.vinted.fr/items/11079101793",
-  "verifiee": "2026-12-05T23:01:42+00:00"
+  "verifiee": "2026-12-06T02:14:32+00:00"
  },
  {
   "analyse": {
@@ -6481,7 +6481,7 @@
   "titre": "PSP 3000 con adattatore USB-C, senza batteria, CFW ARK, marque: Sony, état: Bon état",
   "uid": "vinted:11080988286",
   "url": "https://www.vinted.fr/items/11080988286",
-  "verifiee": "2026-12-05T23:01:40+00:00"
+  "verifiee": "2026-12-06T02:14:30+00:00"
  },
  {
   "analyse": {
@@ -6912,7 +6912,7 @@
   "titre": "Sony Psp 2004 Nera, marque: Sony, état: Bon état",
   "uid": "vinted:11092302789",
   "url": "https://www.vinted.fr/items/11092302789",
-  "verifiee": "2026-12-06T00:01:31+00:00"
+  "verifiee": "2026-12-06T02:14:54+00:00"
  },
  {
   "analyse": {
@@ -7026,7 +7026,7 @@
   "titre": "Sony PSP 3004 con alimentatore e gioco Iron Man, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11093659822",
   "url": "https://www.vinted.fr/items/11093659822",
-  "verifiee": "2026-12-06T00:01:26+00:00"
+  "verifiee": "2026-12-06T02:14:49+00:00"
  },
  {
   "analyse": {
@@ -7196,7 +7196,7 @@
   "titre": "psp 2004 replacement parts, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11097953172",
   "url": "https://www.vinted.fr/items/11097953172",
-  "verifiee": "2026-12-06T00:01:21+00:00"
+  "verifiee": "2026-12-06T02:14:44+00:00"
  },
  {
   "analyse": {
@@ -7253,5 +7253,32 @@
   "uid": "vinted:11103287969",
   "url": "https://www.vinted.fr/items/11103287969",
   "verifiee": "2026-12-06T01:01:18+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 29,
+   "feu": false,
+   "frais": 10.5,
+   "marge_eur": 10,
+   "marge_pct": 13,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 471,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-06T02:14:22+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/01_0043e_2y3X8Pz4ujjJSRfTci2k6mgd/310x430/97e0fcde.webp?s=c2318f67e153ec5168cbd85b8bccafdfd85ace02",
+  "prix_total": 78.2,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "psp 3004, marque: PlayStation, état: Très bon état",
+  "uid": "vinted:11103760281",
+  "url": "https://www.vinted.fr/items/11103760281",
+  "verifiee": "2026-12-06T02:14:25+00:00"
  }
 ]

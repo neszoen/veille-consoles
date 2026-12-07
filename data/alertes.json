@@ -7781,5 +7781,31 @@
   "uid": "vinted:11123100154",
   "url": "https://www.vinted.fr/items/11123100154",
   "verifiee": "2026-12-07T12:31:20+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 43,
+   "feu": true,
+   "frais": 10.5,
+   "marge_eur": 26,
+   "marge_pct": 42,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 473,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-07T13:01:29+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/04_01ead_UUxX1R2fcdQxSq6de6MajTKD/310x430/9d6adaba.webp?s=d5ad49cd6d2cdef886a159624e0bf1163dbde2ff",
+  "prix_total": 62.45,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "PSP 3004, Caricabatterie e Giochi inclusi, marque: Sony, état: Bon état",
+  "uid": "vinted:11123082793",
+  "url": "https://www.vinted.fr/items/11123082793"
  }
 ]

@@ -7669,7 +7669,7 @@
   "titre": "PSP slim, marque: PlayStation, état: Bon état",
   "uid": "vinted:11118373210",
   "url": "https://www.vinted.fr/items/11118373210",
-  "verifiee": "2026-12-07T07:31:16+00:00"
+  "verifiee": "2026-12-07T09:31:23+00:00"
  },
  {
   "analyse": {
@@ -7696,5 +7696,32 @@
   "titre": "Sony PSP-2004 Slim & Lite n...  Artigat 09130",
   "uid": "leboncoin:3324956573",
   "url": "https://www.leboncoin.fr/ad/consoles/3324956573"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 71,
+   "feu": true,
+   "frais": 13.0,
+   "marge_eur": 64,
+   "marge_pct": 138,
+   "mediane": 162.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 494,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 130.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-07T09:31:18+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/01_02006_cg11HwGpR4CEZjD97hNv9X6j/310x430/0864b086.webp?s=0e99e15af0e5f9736a11110249c8e1df414ce0cb",
+  "prix_total": 46.7,
+  "recherche": "PS Vita",
+  "source": "vinted",
+  "titre": "Caixa PS Vita original, marque: PlayStation, état: Satisfaisant",
+  "uid": "vinted:11121245376",
+  "url": "https://www.vinted.fr/items/11121245376",
+  "verifiee": "2026-12-07T09:31:20+00:00"
  }
 ]

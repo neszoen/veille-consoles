@@ -7893,5 +7893,31 @@
   "uid": "vinted:11127663820",
   "url": "https://www.vinted.fr/items/11127663820",
   "verifiee": "2026-12-07T18:01:27+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 34,
+   "feu": false,
+   "frais": 10.5,
+   "marge_eur": 16,
+   "marge_pct": 21,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 473,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-07T18:31:32+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/04_00b85_Ckd9dtcQY9MYUQ8kTCYaFV9z/310x430/55c1cb17.webp?s=9b49c2ab1ff75456091c23b5efb8527557980149",
+  "prix_total": 72.95,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "Sony PSP 3004 lilla con caricatore e custodia, marque: PlayStation, état: Très bon état",
+  "uid": "vinted:11128021219",
+  "url": "https://www.vinted.fr/items/11128021219"
  }
 ]

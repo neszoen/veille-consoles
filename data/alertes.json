@@ -111,7 +111,7 @@
   "titre": "Ds lite menthe",
   "uid": "vinted:10854086719",
   "url": "https://www.vinted.fr/items/10854086719",
-  "verifiee": "2026-12-08T12:31:17+00:00"
+  "verifiee": "2026-12-08T14:31:37+00:00"
  },
  {
   "analyse": {
@@ -341,7 +341,7 @@
   "titre": "Psp e 1004 2a",
   "uid": "vinted:10862758171",
   "url": "https://www.vinted.fr/items/10862758171",
-  "verifiee": "2026-12-08T12:31:30+00:00"
+  "verifiee": "2026-12-08T14:31:48+00:00"
  },
  {
   "analyse": {
@@ -1891,7 +1891,7 @@
   "titre": "PSP 2004 Nera Funzionante con Memory Stick 4GB e Gioco",
   "uid": "vinted:10923257848",
   "url": "https://www.vinted.fr/items/10923257848",
-  "verifiee": "2026-12-08T12:31:27+00:00"
+  "verifiee": "2026-12-08T14:31:45+00:00"
  },
  {
   "analyse": {
@@ -4493,7 +4493,7 @@
   "titre": "Psp slim 2000",
   "uid": "vinted:11009156924",
   "url": "https://www.vinted.fr/items/11009156924",
-  "verifiee": "2026-12-08T12:31:20+00:00"
+  "verifiee": "2026-12-08T14:31:40+00:00"
  },
  {
   "analyse": {
@@ -5262,7 +5262,7 @@
   "titre": "PS Vita",
   "uid": "vinted:11036251784",
   "url": "https://www.vinted.fr/items/11036251784",
-  "verifiee": "2026-12-08T12:31:15+00:00"
+  "verifiee": "2026-12-08T14:31:35+00:00"
  },
  {
   "analyse": {
@@ -7459,7 +7459,7 @@
   "titre": "Piezas PSP 2000, marque: PlayStation, état: Neuf avec étiquette",
   "uid": "vinted:11113249161",
   "url": "https://www.vinted.fr/items/11113249161",
-  "verifiee": "2026-12-08T12:31:22+00:00"
+  "verifiee": "2026-12-08T14:31:42+00:00"
  },
  {
   "analyse": {
@@ -8152,5 +8152,32 @@
   "uid": "vinted:11136939798",
   "url": "https://www.vinted.fr/items/11136939798",
   "verifiee": "2026-12-08T13:31:22+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 71,
+   "feu": true,
+   "frais": 6.5,
+   "marge_eur": 27,
+   "marge_pct": 104,
+   "mediane": 88.69,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 477,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 65.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-08T14:31:30+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/05_0223a_MAJSvXPT775vJtk7QH88Sy4L/310x430/7d12bd4c.webp?s=3f66e22e1968f1e74cd54068efd05319665b3c68",
+  "prix_total": 25.7,
+  "recherche": "PSP 1000",
+  "source": "vinted",
+  "titre": "Libretto istruzioni psp fat, marque: PlayStation, état: Neuf sans étiquette",
+  "uid": "vinted:11137829514",
+  "url": "https://www.vinted.fr/items/11137829514",
+  "verifiee": "2026-12-08T14:31:32+00:00"
  }
 ]

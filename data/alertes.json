@@ -8013,5 +8013,57 @@
   "url": "https://www.vinted.fr/items/11130110522",
   "vendue": "2026-12-07T23:31:22+00:00",
   "verifiee": "2026-12-07T23:31:22+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 65,
+   "feu": true,
+   "frais": 10.5,
+   "marge_eur": 50,
+   "marge_pct": 133,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 473,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-08T07:01:23+00:00",
+  "etat": "inconnu",
+  "photo": "https://img8.leboncoin.fr/emailing/search/chip-livraison-2x.png",
+  "prix_total": 38.0,
+  "recherche": "PSP 3000",
+  "source": "leboncoin",
+  "titre": "Psp 3004 rouge  Pamiers 09100",
+  "uid": "leboncoin:3325325190",
+  "url": "https://www.leboncoin.fr/ad/consoles/3325325190"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 57,
+   "feu": true,
+   "frais": 6.5,
+   "marge_eur": 14,
+   "marge_pct": 38,
+   "mediane": 88.69,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 478,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 65.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-08T07:01:25+00:00",
+  "etat": "inconnu",
+  "photo": "https://img8.leboncoin.fr/emailing/search/chip-livraison-2x.png",
+  "prix_total": 38.0,
+  "recherche": "PSP 1000",
+  "source": "leboncoin",
+  "titre": "Psp 1004  Barentin 76360",
+  "uid": "leboncoin:3325549996",
+  "url": "https://www.leboncoin.fr/ad/consoles/3325549996"
  }
 ]

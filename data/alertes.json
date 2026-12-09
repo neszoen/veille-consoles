@@ -8454,5 +8454,59 @@
   "uid": "vinted:11153444941",
   "url": "https://www.vinted.fr/items/11153444941",
   "verifiee": "2026-12-09T18:01:40+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 51,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 22,
+   "marge_pct": 44,
+   "mediane": 99.19,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 455,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-09T19:01:27+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/04_0036d_XRm9C1UJPse2h5QgfNnyLJp2/310x430/91a51ffc.webp?s=e43cae9a8a365f7a5a0e78a09a9dd25beca37501",
+  "prix_total": 48.8,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "Sony Psp 2000 Console Portatile Nera, marque: Sony, état: Bon état",
+  "uid": "vinted:11154218745",
+  "url": "https://www.vinted.fr/items/11154218745",
+  "verifiee": "2026-12-09T19:01:31+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 45,
+   "feu": true,
+   "frais": 13.0,
+   "marge_eur": 22,
+   "marge_pct": 25,
+   "mediane": 162.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 495,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 130.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-09T19:01:28+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/05_01e5d_RvwuJzDHNJYUs1aVvjGXBwFd/310x430/c702e9c1.webp?s=b81043d2e0e75cf24fba38a09b280dc6caaf6ffa",
+  "prix_total": 88.7,
+  "recherche": "PS Vita",
+  "source": "vinted",
+  "titre": "Playstation Vita, marque: PlayStation, état: Très bon état",
+  "uid": "vinted:11154249497",
+  "url": "https://www.vinted.fr/items/11154249497",
+  "verifiee": "2026-12-09T19:01:33+00:00"
  }
 ]

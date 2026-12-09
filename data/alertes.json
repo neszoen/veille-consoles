@@ -8396,5 +8396,31 @@
   "uid": "vinted:11148095630",
   "url": "https://www.vinted.fr/items/11148095630",
   "verifiee": "2026-12-09T15:31:39+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 42,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 13,
+   "marge_pct": 23,
+   "mediane": 99.19,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 451,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-09T16:31:38+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/01_01980_dnNUQvyWv2L4eHYCaqaR5cPB/310x430/f796c29f.webp?s=02e9fc554d6734ecf86fc7a3a113fe570e7b10bc",
+  "prix_total": 57.19,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "Sony Playstation Portable PSP 2000 Rot Schwarz Spiderman 3 Edition Konsole Beschreibung lesen, marque: PlayStation, état: Bon état",
+  "uid": "vinted:11152383537",
+  "url": "https://www.vinted.fr/items/11152383537"
  }
 ]

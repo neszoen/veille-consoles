@@ -7444,7 +7444,7 @@
   "titre": "PSP 2000 blanca, marque: PlayStation, état: Neuf avec étiquette",
   "uid": "vinted:11113286650",
   "url": "https://www.vinted.fr/items/11113286650",
-  "verifiee": "2026-12-09T19:31:20+00:00"
+  "verifiee": "2026-12-09T21:31:32+00:00"
  },
  {
   "analyse": {
@@ -7750,7 +7750,7 @@
   "titre": "Caixa PS Vita original, marque: PlayStation, état: Satisfaisant",
   "uid": "vinted:11121245376",
   "url": "https://www.vinted.fr/items/11121245376",
-  "verifiee": "2026-12-09T19:31:17+00:00"
+  "verifiee": "2026-12-09T21:31:30+00:00"
  },
  {
   "analyse": {
@@ -8486,7 +8486,7 @@
   "titre": "Sony Psp 2000 Console Portatile Nera, marque: Sony, état: Bon état",
   "uid": "vinted:11154218745",
   "url": "https://www.vinted.fr/items/11154218745",
-  "verifiee": "2026-12-09T19:01:31+00:00"
+  "verifiee": "2026-12-09T21:31:25+00:00"
  },
  {
   "analyse": {
@@ -8506,6 +8506,7 @@
   },
   "date_alerte": "2026-12-09T19:01:28+00:00",
   "etat": "fonctionnel",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/05_01e5d_RvwuJzDHNJYUs1aVvjGXBwFd/310x430/c702e9c1.webp?s=b81043d2e0e75cf24fba38a09b280dc6caaf6ffa",
   "prix_total": 88.7,
   "recherche": "PS Vita",
@@ -8513,7 +8514,8 @@
   "titre": "Playstation Vita, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11154249497",
   "url": "https://www.vinted.fr/items/11154249497",
-  "verifiee": "2026-12-09T19:01:33+00:00"
+  "vendue": "2026-12-09T21:31:27+00:00",
+  "verifiee": "2026-12-09T21:31:27+00:00"
  },
  {
   "analyse": {

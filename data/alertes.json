@@ -111,7 +111,7 @@
   "titre": "Ds lite menthe",
   "uid": "vinted:10854086719",
   "url": "https://www.vinted.fr/items/10854086719",
-  "verifiee": "2026-12-10T10:02:02+00:00"
+  "verifiee": "2026-12-10T12:31:33+00:00"
  },
  {
   "analyse": {
@@ -341,7 +341,7 @@
   "titre": "Psp e 1004 2a",
   "uid": "vinted:10862758171",
   "url": "https://www.vinted.fr/items/10862758171",
-  "verifiee": "2026-12-10T10:02:15+00:00"
+  "verifiee": "2026-12-10T12:31:45+00:00"
  },
  {
   "analyse": {
@@ -1230,7 +1230,7 @@
   "titre": "Sony Psp 2004",
   "uid": "vinted:10906868630",
   "url": "https://www.vinted.fr/items/10906868630",
-  "verifiee": "2026-12-10T10:02:20+00:00"
+  "verifiee": "2026-12-10T12:31:50+00:00"
  },
  {
   "analyse": {
@@ -1891,7 +1891,7 @@
   "titre": "PSP 2004 Nera Funzionante con Memory Stick 4GB e Gioco",
   "uid": "vinted:10923257848",
   "url": "https://www.vinted.fr/items/10923257848",
-  "verifiee": "2026-12-10T10:02:12+00:00"
+  "verifiee": "2026-12-10T12:31:43+00:00"
  },
  {
   "analyse": {
@@ -2984,7 +2984,7 @@
   "titre": "Psp 1004",
   "uid": "vinted:10962375561",
   "url": "https://www.vinted.fr/items/10962375561",
-  "verifiee": "2026-12-10T10:01:49+00:00"
+  "verifiee": "2026-12-10T12:31:21+00:00"
  },
  {
   "analyse": {
@@ -4497,7 +4497,7 @@
   "titre": "Psp slim 2000",
   "uid": "vinted:11009156924",
   "url": "https://www.vinted.fr/items/11009156924",
-  "verifiee": "2026-12-10T10:02:05+00:00"
+  "verifiee": "2026-12-10T12:31:35+00:00"
  },
  {
   "analyse": {
@@ -5268,7 +5268,7 @@
   "titre": "PS Vita",
   "uid": "vinted:11036251784",
   "url": "https://www.vinted.fr/items/11036251784",
-  "verifiee": "2026-12-10T10:02:00+00:00"
+  "verifiee": "2026-12-10T12:31:31+00:00"
  },
  {
   "analyse": {
@@ -6329,7 +6329,7 @@
   "titre": "Ps vita slim ( consola de juegos ), marque: PlayStation, état: Bon état",
   "uid": "vinted:11074094687",
   "url": "https://www.vinted.fr/items/11074094687",
-  "verifiee": "2026-12-10T10:01:52+00:00"
+  "verifiee": "2026-12-10T12:31:23+00:00"
  },
  {
   "analyse": {
@@ -6584,7 +6584,7 @@
   "titre": "Psp 3004 com acessórios, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11083035249",
   "url": "https://www.vinted.fr/items/11083035249",
-  "verifiee": "2026-12-10T10:01:54+00:00"
+  "verifiee": "2026-12-10T12:31:26+00:00"
  },
  {
   "analyse": {
@@ -7471,7 +7471,7 @@
   "titre": "Piezas PSP 2000, marque: PlayStation, état: Neuf avec étiquette",
   "uid": "vinted:11113249161",
   "url": "https://www.vinted.fr/items/11113249161",
-  "verifiee": "2026-12-10T10:02:07+00:00"
+  "verifiee": "2026-12-10T12:31:38+00:00"
  },
  {
   "analyse": {
@@ -8202,7 +8202,7 @@
   "titre": "Libretto istruzioni psp fat, marque: PlayStation, état: Neuf sans étiquette",
   "uid": "vinted:11137829514",
   "url": "https://www.vinted.fr/items/11137829514",
-  "verifiee": "2026-12-10T10:01:57+00:00"
+  "verifiee": "2026-12-10T12:31:28+00:00"
  },
  {
   "analyse": {
@@ -8229,7 +8229,7 @@
   "titre": "Psp 3004+ Custodia, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11140182454",
   "url": "https://www.vinted.fr/items/11140182454",
-  "verifiee": "2026-12-10T10:02:18+00:00"
+  "verifiee": "2026-12-10T12:31:47+00:00"
  },
  {
   "analyse": {
@@ -8542,7 +8542,7 @@
   "titre": "PS Vita, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11155992011",
   "url": "https://www.vinted.fr/items/11155992011",
-  "verifiee": "2026-12-10T10:02:10+00:00"
+  "verifiee": "2026-12-10T12:31:40+00:00"
  },
  {
   "analyse": {
@@ -8591,6 +8591,7 @@
   },
   "date_alerte": "2026-12-10T10:01:44+00:00",
   "etat": "hs",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/01_026a7_TFW1Arbit13F6xS4AqFEHVG5/310x430/a4cfa6d9.webp?s=f0b4bb6e071944682a24b8cc7303a3369a375170",
   "prix_total": 30.95,
   "recherche": "PSP 3000",
@@ -8598,7 +8599,8 @@
   "titre": "Sony PSP 3000 Nera - Non testata / Da riparare o per ricambi, marque: Sony, état: Bon état",
   "uid": "vinted:11160191594",
   "url": "https://www.vinted.fr/items/11160191594",
-  "verifiee": "2026-12-10T10:01:46+00:00"
+  "vendue": "2026-12-10T12:31:19+00:00",
+  "verifiee": "2026-12-10T12:31:19+00:00"
  },
  {
   "analyse": {

@@ -8261,6 +8261,7 @@
   },
   "date_alerte": "2026-12-08T18:01:29+00:00",
   "etat": "fonctionnel",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/04_00367_fKaPBX9wtjAVfNuQsfMCJ1jn/310x430/14f19397.webp?s=8b1b30272a6c0e7dced4a620208720e0744048fa",
   "prix_total": 51.95,
   "recherche": "PSP 2000",
@@ -8268,7 +8269,8 @@
   "titre": "Sony Psp 2004 avec chargeur et jeu, marque: Sony, état: Bon état",
   "uid": "vinted:11140640067",
   "url": "https://www.vinted.fr/items/11140640067",
-  "verifiee": "2026-12-11T18:31:17+00:00"
+  "vendue": "2026-12-11T20:31:19+00:00",
+  "verifiee": "2026-12-11T20:31:19+00:00"
  },
  {
   "analyse": {

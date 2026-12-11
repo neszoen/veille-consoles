@@ -8869,5 +8869,31 @@
   "uid": "vinted:11170907402",
   "url": "https://www.vinted.fr/items/11170907402",
   "verifiee": "2026-12-11T09:01:26+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 59,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 30,
+   "marge_pct": 75,
+   "mediane": 99.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 473,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-11T11:31:22+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/06_00f60_RMmh2xyzuNi7grapsbu57hdy/310x430/ff9af749.webp?s=f7b675b6b2588f77da3e97b0b47d90447be2c443",
+  "prix_total": 40.4,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "Sony PSP-2004 noire modée – testée, sans batterie, marque: Sony, état: Satisfaisant",
+  "uid": "vinted:11172870757",
+  "url": "https://www.vinted.fr/items/11172870757"
  }
 ]

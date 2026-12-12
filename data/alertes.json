@@ -9186,7 +9186,7 @@
   "titre": "PSP 1000 + juego, marque: PlayStation, état: Satisfaisant",
   "uid": "vinted:11184832132",
   "url": "https://www.vinted.fr/items/11184832132",
-  "verifiee": "2026-12-12T15:01:21+00:00"
+  "verifiee": "2026-12-12T17:01:26+00:00"
  },
  {
   "analyse": {
@@ -9353,5 +9353,32 @@
   "uid": "vinted:11188308026",
   "url": "https://www.vinted.fr/items/11188308026",
   "verifiee": "2026-12-12T16:31:22+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 78,
+   "feu": true,
+   "frais": 10.5,
+   "marge_eur": 64,
+   "marge_pct": 259,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 469,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-12T17:01:21+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/05_008b6_h1YDXvPyFRyo6RfgWmcbDiPp/310x430/66633535.webp?s=14416cd9eab803ffde3a7752fe70a453d386e6c7",
+  "prix_total": 24.65,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "Psp 3004 da testare, marque: Sony, état: Satisfaisant",
+  "uid": "vinted:11188623776",
+  "url": "https://www.vinted.fr/items/11188623776",
+  "verifiee": "2026-12-12T17:01:23+00:00"
  }
 ]

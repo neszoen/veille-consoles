@@ -111,7 +111,7 @@
   "titre": "Ds lite menthe",
   "uid": "vinted:10854086719",
   "url": "https://www.vinted.fr/items/10854086719",
-  "verifiee": "2026-12-12T11:01:40+00:00"
+  "verifiee": "2026-12-12T13:31:41+00:00"
  },
  {
   "analyse": {
@@ -341,7 +341,7 @@
   "titre": "Psp e 1004 2a",
   "uid": "vinted:10862758171",
   "url": "https://www.vinted.fr/items/10862758171",
-  "verifiee": "2026-12-12T11:26:58+00:00"
+  "verifiee": "2026-12-12T13:31:51+00:00"
  },
  {
   "analyse": {
@@ -1891,7 +1891,7 @@
   "titre": "PSP 2004 Nera Funzionante con Memory Stick 4GB e Gioco",
   "uid": "vinted:10923257848",
   "url": "https://www.vinted.fr/items/10923257848",
-  "verifiee": "2026-12-12T11:26:56+00:00"
+  "verifiee": "2026-12-12T13:31:48+00:00"
  },
  {
   "analyse": {
@@ -2984,7 +2984,7 @@
   "titre": "Psp 1004",
   "uid": "vinted:10962375561",
   "url": "https://www.vinted.fr/items/10962375561",
-  "verifiee": "2026-12-12T11:01:28+00:00"
+  "verifiee": "2026-12-12T13:31:29+00:00"
  },
  {
   "analyse": {
@@ -4499,7 +4499,7 @@
   "titre": "Psp slim 2000",
   "uid": "vinted:11009156924",
   "url": "https://www.vinted.fr/items/11009156924",
-  "verifiee": "2026-12-12T11:26:51+00:00"
+  "verifiee": "2026-12-12T13:31:44+00:00"
  },
  {
   "analyse": {
@@ -5270,7 +5270,7 @@
   "titre": "PS Vita",
   "uid": "vinted:11036251784",
   "url": "https://www.vinted.fr/items/11036251784",
-  "verifiee": "2026-12-12T11:01:38+00:00"
+  "verifiee": "2026-12-12T13:31:39+00:00"
  },
  {
   "analyse": {
@@ -5297,7 +5297,7 @@
   "titre": "Sony PSP 1000 preto",
   "uid": "vinted:11037168359",
   "url": "https://www.vinted.fr/items/11037168359",
-  "verifiee": "2026-12-12T11:01:25+00:00"
+  "verifiee": "2026-12-12T13:31:26+00:00"
  },
  {
   "analyse": {
@@ -6592,7 +6592,7 @@
   "titre": "Psp 3004 com acessórios, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11083035249",
   "url": "https://www.vinted.fr/items/11083035249",
-  "verifiee": "2026-12-12T11:01:32+00:00"
+  "verifiee": "2026-12-12T13:31:34+00:00"
  },
  {
   "analyse": {
@@ -7481,7 +7481,7 @@
   "titre": "Piezas PSP 2000, marque: PlayStation, état: Neuf avec étiquette",
   "uid": "vinted:11113249161",
   "url": "https://www.vinted.fr/items/11113249161",
-  "verifiee": "2026-12-12T11:26:53+00:00"
+  "verifiee": "2026-12-12T13:31:46+00:00"
  },
  {
   "analyse": {
@@ -8216,7 +8216,7 @@
   "titre": "Libretto istruzioni psp fat, marque: PlayStation, état: Neuf sans étiquette",
   "uid": "vinted:11137829514",
   "url": "https://www.vinted.fr/items/11137829514",
-  "verifiee": "2026-12-12T11:01:35+00:00"
+  "verifiee": "2026-12-12T13:31:36+00:00"
  },
  {
   "analyse": {
@@ -8243,7 +8243,7 @@
   "titre": "Psp 3004+ Custodia, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11140182454",
   "url": "https://www.vinted.fr/items/11140182454",
-  "verifiee": "2026-12-12T11:27:01+00:00"
+  "verifiee": "2026-12-12T13:31:53+00:00"
  },
  {
   "analyse": {
@@ -8872,7 +8872,7 @@
   "titre": "Sony playStation portable Psp 3000, marque: Sony, état: Bon état",
   "uid": "vinted:11170907402",
   "url": "https://www.vinted.fr/items/11170907402",
-  "verifiee": "2026-12-12T11:01:30+00:00"
+  "verifiee": "2026-12-12T13:31:31+00:00"
  },
  {
   "analyse": {
@@ -9212,5 +9212,32 @@
   "uid": "vinted:11184859840",
   "url": "https://www.vinted.fr/items/11184859840",
   "verifiee": "2026-12-12T12:31:26+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 49,
+   "feu": true,
+   "frais": 13.0,
+   "marge_eur": 22,
+   "marge_pct": 25,
+   "mediane": 172.6,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 496,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 130.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-12T13:31:21+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/06_01b16_K87oMZkxTrynJMt8Zf4qqfrc/310x430/6ffdeca6.webp?s=d1bc0128b493a9a18f473b1093b1297d03c9a615",
+  "prix_total": 88.7,
+  "recherche": "PS Vita",
+  "source": "vinted",
+  "titre": "PlayStation vita, marque: PlayStation, état: Très bon état",
+  "uid": "vinted:11185576230",
+  "url": "https://www.vinted.fr/items/11185576230",
+  "verifiee": "2026-12-12T13:31:24+00:00"
  }
 ]

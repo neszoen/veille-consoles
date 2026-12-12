@@ -341,7 +341,7 @@
   "titre": "Psp e 1004 2a",
   "uid": "vinted:10862758171",
   "url": "https://www.vinted.fr/items/10862758171",
-  "verifiee": "2026-12-12T09:01:37+00:00"
+  "verifiee": "2026-12-12T11:26:58+00:00"
  },
  {
   "analyse": {
@@ -1230,7 +1230,7 @@
   "titre": "Sony Psp 2004",
   "uid": "vinted:10906868630",
   "url": "https://www.vinted.fr/items/10906868630",
-  "verifiee": "2026-12-12T09:01:42+00:00"
+  "verifiee": "2026-12-12T11:27:03+00:00"
  },
  {
   "analyse": {
@@ -1891,7 +1891,7 @@
   "titre": "PSP 2004 Nera Funzionante con Memory Stick 4GB e Gioco",
   "uid": "vinted:10923257848",
   "url": "https://www.vinted.fr/items/10923257848",
-  "verifiee": "2026-12-12T09:01:34+00:00"
+  "verifiee": "2026-12-12T11:26:56+00:00"
  },
  {
   "analyse": {
@@ -2208,7 +2208,7 @@
   "titre": "Sony PSP-2004 Nera (Piano Black)  (Senza Batteria)",
   "uid": "vinted:10940405225",
   "url": "https://www.vinted.fr/items/10940405225",
-  "verifiee": "2026-12-12T09:01:57+00:00"
+  "verifiee": "2026-12-12T11:27:18+00:00"
  },
  {
   "analyse": {
@@ -2583,7 +2583,7 @@
   "titre": "psp 1004",
   "uid": "vinted:10947166542",
   "url": "https://www.vinted.fr/items/10947166542",
-  "verifiee": "2026-12-12T09:01:59+00:00"
+  "verifiee": "2026-12-12T11:27:20+00:00"
  },
  {
   "analyse": {
@@ -3212,7 +3212,7 @@
   "titre": "Psp 1004 fat",
   "uid": "vinted:10970748036",
   "url": "https://www.vinted.fr/items/10970748036",
-  "verifiee": "2026-12-12T09:01:54+00:00"
+  "verifiee": "2026-12-12T11:27:15+00:00"
  },
  {
   "analyse": {
@@ -3355,7 +3355,7 @@
   "titre": "Console Sony PSP 3000 Pearl White (Bianca) - Usata / Da rivedere esteticamente",
   "uid": "vinted:10973337190",
   "url": "https://www.vinted.fr/items/10973337190",
-  "verifiee": "2026-12-12T09:01:52+00:00"
+  "verifiee": "2026-12-12T11:27:13+00:00"
  },
  {
   "analyse": {
@@ -3556,7 +3556,7 @@
   "titre": "Psp 3004",
   "uid": "vinted:10982911967",
   "url": "https://www.vinted.fr/items/10982911967",
-  "verifiee": "2026-12-12T09:01:44+00:00"
+  "verifiee": "2026-12-12T11:27:05+00:00"
  },
  {
   "analyse": {
@@ -4499,7 +4499,7 @@
   "titre": "Psp slim 2000",
   "uid": "vinted:11009156924",
   "url": "https://www.vinted.fr/items/11009156924",
-  "verifiee": "2026-12-12T09:01:29+00:00"
+  "verifiee": "2026-12-12T11:26:51+00:00"
  },
  {
   "analyse": {
@@ -6018,7 +6018,7 @@
   "titre": "PSP 3004, marque: Sony, état: Très bon état",
   "uid": "vinted:11062859014",
   "url": "https://www.vinted.fr/items/11062859014",
-  "verifiee": "2026-12-12T09:01:49+00:00"
+  "verifiee": "2026-12-12T11:27:10+00:00"
  },
  {
   "analyse": {
@@ -7481,7 +7481,7 @@
   "titre": "Piezas PSP 2000, marque: PlayStation, état: Neuf avec étiquette",
   "uid": "vinted:11113249161",
   "url": "https://www.vinted.fr/items/11113249161",
-  "verifiee": "2026-12-12T09:01:31+00:00"
+  "verifiee": "2026-12-12T11:26:53+00:00"
  },
  {
   "analyse": {
@@ -8023,7 +8023,7 @@
   "titre": "Sony PSP 2004 Slim Blanca – Funciona, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11129349993",
   "url": "https://www.vinted.fr/items/11129349993",
-  "verifiee": "2026-12-12T09:01:47+00:00"
+  "verifiee": "2026-12-12T11:27:08+00:00"
  },
  {
   "analyse": {
@@ -8243,7 +8243,7 @@
   "titre": "Psp 3004+ Custodia, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11140182454",
   "url": "https://www.vinted.fr/items/11140182454",
-  "verifiee": "2026-12-12T09:01:39+00:00"
+  "verifiee": "2026-12-12T11:27:01+00:00"
  },
  {
   "analyse": {
@@ -9005,6 +9005,7 @@
   },
   "date_alerte": "2026-12-12T09:01:24+00:00",
   "etat": "fonctionnel",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/02_00add_ozm4EPQXzMBCJns7YHwTEbJW/310x430/65dddb2f.webp?s=87e67375747d70f5b9b1889e6de74c9546d43793",
   "prix_total": 70.5,
   "recherche": "PSP 3000",
@@ -9012,7 +9013,8 @@
   "titre": "PSP 3004, marque: PlayStation, état: Bon état",
   "uid": "vinted:11182656309",
   "url": "https://www.vinted.fr/items/11182656309",
-  "verifiee": "2026-12-12T09:01:26+00:00"
+  "vendue": "2026-12-12T11:26:48+00:00",
+  "verifiee": "2026-12-12T11:26:48+00:00"
  },
  {
   "analyse": {

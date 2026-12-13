@@ -3011,7 +3011,7 @@
   "titre": "console noire PSP-2004 sans batterie et sans chargeur",
   "uid": "vinted:10962542090",
   "url": "https://www.vinted.fr/items/10962542090",
-  "verifiee": "2026-12-13T11:01:28+00:00"
+  "verifiee": "2026-12-13T13:31:17+00:00"
  },
  {
   "analyse": {
@@ -6480,7 +6480,7 @@
   "titre": "playstation psp 2004, marque: PlayStation, état: Satisfaisant",
   "uid": "vinted:11079101793",
   "url": "https://www.vinted.fr/items/11079101793",
-  "verifiee": "2026-12-13T11:31:11+00:00"
+  "verifiee": "2026-12-13T13:31:20+00:00"
  },
  {
   "analyse": {
@@ -9604,6 +9604,7 @@
   },
   "date_alerte": "2026-12-13T11:01:23+00:00",
   "etat": "inconnu",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/04_0001f_dzwH6Rdy1YtFMqbvTii93Vdt/310x430/ebfaa6cb.webp?s=81f8d8bac74fdf83df79f6d041078ab5e9722a1b",
   "prix_total": 51.95,
   "recherche": "PSP 3000",
@@ -9611,6 +9612,7 @@
   "titre": "sony psp 3004 nera + caricatore + fifa 11, marque: Sony, état: Bon état",
   "uid": "vinted:11196602319",
   "url": "https://www.vinted.fr/items/11196602319",
-  "verifiee": "2026-12-13T11:01:26+00:00"
+  "vendue": "2026-12-13T13:31:15+00:00",
+  "verifiee": "2026-12-13T13:31:15+00:00"
  }
 ]

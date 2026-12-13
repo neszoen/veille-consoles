@@ -9475,5 +9475,32 @@
   "url": "https://www.vinted.fr/items/11191041558",
   "vendue": "2026-12-12T22:31:18+00:00",
   "verifiee": "2026-12-12T22:31:18+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 55,
+   "feu": true,
+   "frais": 13.0,
+   "marge_eur": 34,
+   "marge_pct": 44,
+   "mediane": 172.6,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 496,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 130.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-13T00:31:16+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/06_00d12_RpcitWBy7Qz6p9YkzSnHjpfR/310x430/b3724a93.webp?s=4f9768ea71dde1b8bdca2da19fd61835092fa5d9",
+  "prix_total": 77.15,
+  "recherche": "PS Vita",
+  "source": "vinted",
+  "titre": "Console psp vita e1004 + 12 jeux chargeur housse, marque: PlayStation, état: Très bon état",
+  "uid": "vinted:11193309217",
+  "url": "https://www.vinted.fr/items/11193309217",
+  "verifiee": "2026-12-13T00:31:19+00:00"
  }
 ]

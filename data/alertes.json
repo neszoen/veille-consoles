@@ -9529,5 +9529,31 @@
   "uid": "vinted:11194653603",
   "url": "https://www.vinted.fr/items/11194653603",
   "verifiee": "2026-12-13T07:01:27+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 69,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 40,
+   "marge_pct": 128,
+   "mediane": 99.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 475,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-13T08:31:27+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/01_00496_Ce1XCKGXqNefArhiwxp3QweQ/310x430/691b948a.webp?s=3b134d095a2e1d6a3331732b003cfe55aaf823f5",
+  "prix_total": 30.95,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "Console Sony Psp slim, marque: Sony, état: Bon état",
+  "uid": "vinted:11195025725",
+  "url": "https://www.vinted.fr/items/11195025725"
  }
 ]

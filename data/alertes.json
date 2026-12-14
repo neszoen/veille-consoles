@@ -10160,5 +10160,31 @@
   "uid": "vinted:11216206284",
   "url": "https://www.vinted.fr/items/11216206284",
   "verifiee": "2026-12-14T18:31:31+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 73,
+   "feu": true,
+   "frais": 13.0,
+   "marge_eur": 64,
+   "marge_pct": 138,
+   "mediane": 172.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 496,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 130.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-14T20:01:44+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/06_00e1c_8MBk94Az45ExskDiQ2EwGi6r/310x430/2eccde57.webp?s=3814ecf287cb0e4019720028c2c602bd8f5a0fcd",
+  "prix_total": 46.7,
+  "recherche": "PS Vita",
+  "source": "vinted",
+  "titre": "Vend console ps vita, marque: Sony, état: Satisfaisant",
+  "uid": "vinted:11217730124",
+  "url": "https://www.vinted.fr/items/11217730124"
  }
 ]

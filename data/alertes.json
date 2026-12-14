@@ -9896,5 +9896,31 @@
   "uid": "vinted:11209444890",
   "url": "https://www.vinted.fr/items/11209444890",
   "verifiee": "2026-12-14T05:31:20+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 61,
+   "feu": true,
+   "frais": 10.5,
+   "marge_eur": 46,
+   "marge_pct": 106,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 471,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-14T06:31:25+00:00",
+  "etat": "inconnu",
+  "photo": "https://img8.leboncoin.fr/emailing/search/chip-livraison-2x.png",
+  "prix_total": 43.0,
+  "recherche": "PSP 3000",
+  "source": "leboncoin",
+  "titre": "Psp slim blanc psp - 3004  Épinay-sur-Seine 93800",
+  "uid": "leboncoin:3329196047",
+  "url": "https://www.leboncoin.fr/ad/consoles/3329196047"
  }
 ]

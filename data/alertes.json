@@ -10553,6 +10553,7 @@
   },
   "date_alerte": "2026-12-15T19:01:29+00:00",
   "etat": "inconnu",
+  "motif_vendue": "retiree",
   "photo": "https://images1.vinted.net/t/01_00991_t9kdDjfZX1yQxySKjRMqLtoa/310x430/c9df75a8.webp?s=ad54c1b5caefb508e05ed05f72711e281227f4ed",
   "prix_total": 41.45,
   "recherche": "PSP 1000",
@@ -10560,7 +10561,8 @@
   "titre": "PSP 1004 blanca, marque: PlayStation, état: Satisfaisant",
   "uid": "vinted:11228236574",
   "url": "https://www.vinted.fr/items/11228236574",
-  "verifiee": "2026-12-15T19:01:33+00:00"
+  "vendue": "2026-12-15T21:01:40+00:00",
+  "verifiee": "2026-12-15T21:01:40+00:00"
  },
  {
   "analyse": {
@@ -10587,7 +10589,7 @@
   "titre": "PSP 1004, marque: Sony, état: Bon état",
   "uid": "vinted:11228292734",
   "url": "https://www.vinted.fr/items/11228292734",
-  "verifiee": "2026-12-15T19:01:35+00:00"
+  "verifiee": "2026-12-15T21:01:43+00:00"
  },
  {
   "analyse": {
@@ -10615,5 +10617,32 @@
   "uid": "vinted:11228654155",
   "url": "https://www.vinted.fr/items/11228654155",
   "verifiee": "2026-12-15T19:31:25+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 55,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 26,
+   "marge_pct": 58,
+   "mediane": 99.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 469,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-15T21:01:36+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/05_008b0_crZpYCB8KwpBNyJJecC1Xuwh/310x430/185447a9.webp?s=1d47ec642ddf3ab821ee528b8e2a1aa1d48aa25c",
+  "prix_total": 44.6,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "Psp 2004 Silver con Memory card 4 GB, marque: PlayStation, état: Satisfaisant",
+  "uid": "vinted:11229710481",
+  "url": "https://www.vinted.fr/items/11229710481",
+  "verifiee": "2026-12-15T21:01:38+00:00"
  }
 ]

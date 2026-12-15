@@ -10365,5 +10365,31 @@
   "uid": "vinted:11219878178",
   "url": "https://www.vinted.fr/items/11219878178",
   "verifiee": "2026-12-15T06:31:48+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 47,
+   "feu": true,
+   "frais": 10.5,
+   "marge_eur": 30,
+   "marge_pct": 53,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 468,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-15T07:31:12+00:00",
+  "etat": "inconnu",
+  "photo": "https://img8.leboncoin.fr/emailing/search/chip-livraison-2x.png",
+  "prix_total": 58.0,
+  "recherche": "PSP 3000",
+  "source": "leboncoin",
+  "titre": ": Lot de 2 PSP 3000 Sony –...  Sarrebourg 57400",
+  "uid": "leboncoin:3329778149",
+  "url": "https://www.leboncoin.fr/ad/consoles/3329778149"
  }
 ]

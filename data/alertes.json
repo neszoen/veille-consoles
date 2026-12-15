@@ -341,7 +341,7 @@
   "titre": "Psp e 1004 2a",
   "uid": "vinted:10862758171",
   "url": "https://www.vinted.fr/items/10862758171",
-  "verifiee": "2026-12-15T16:01:38+00:00"
+  "verifiee": "2026-12-15T19:01:45+00:00"
  },
  {
   "analyse": {
@@ -1893,7 +1893,7 @@
   "titre": "PSP 2004 Nera Funzionante con Memory Stick 4GB e Gioco",
   "uid": "vinted:10923257848",
   "url": "https://www.vinted.fr/items/10923257848",
-  "verifiee": "2026-12-15T16:01:35+00:00"
+  "verifiee": "2026-12-15T19:01:42+00:00"
  },
  {
   "analyse": {
@@ -4157,7 +4157,7 @@
   "titre": "Sony PSP 2004 Eu Brickata + accessori e gioco",
   "uid": "vinted:11000508061",
   "url": "https://www.vinted.fr/items/11000508061",
-  "verifiee": "2026-12-15T16:01:30+00:00"
+  "verifiee": "2026-12-15T19:01:38+00:00"
  },
  {
   "analyse": {
@@ -4445,7 +4445,7 @@
   "titre": "Scambio lotto Wii per psp oppure PS vita per foto aggiunte scrivete",
   "uid": "vinted:11008273513",
   "url": "https://www.vinted.fr/items/11008273513",
-  "verifiee": "2026-12-15T16:31:43+00:00"
+  "verifiee": "2026-12-15T19:02:00+00:00"
  },
  {
   "analyse": {
@@ -4930,7 +4930,7 @@
   "titre": "psp 2000",
   "uid": "vinted:11024643200",
   "url": "https://www.vinted.fr/items/11024643200",
-  "verifiee": "2026-12-15T16:01:33+00:00"
+  "verifiee": "2026-12-15T19:01:40+00:00"
  },
  {
   "analyse": {
@@ -5303,7 +5303,7 @@
   "titre": "Sony PSP 1000 preto",
   "uid": "vinted:11037168359",
   "url": "https://www.vinted.fr/items/11037168359",
-  "verifiee": "2026-12-15T16:31:45+00:00"
+  "verifiee": "2026-12-15T19:02:02+00:00"
  },
  {
   "analyse": {
@@ -7437,7 +7437,7 @@
   "titre": "PlayStation Psp 1004, marque: PlayStation, état: Satisfaisant",
   "uid": "vinted:11107976329",
   "url": "https://www.vinted.fr/items/11107976329",
-  "verifiee": "2026-12-15T16:31:35+00:00"
+  "verifiee": "2026-12-15T19:01:53+00:00"
  },
  {
   "analyse": {
@@ -7605,7 +7605,7 @@
   "titre": "Psp 3004, marque: PlayStation, état: Bon état",
   "uid": "vinted:11113899809",
   "url": "https://www.vinted.fr/items/11113899809",
-  "verifiee": "2026-12-15T16:31:33+00:00"
+  "verifiee": "2026-12-15T19:01:50+00:00"
  },
  {
   "analyse": {
@@ -9604,7 +9604,7 @@
   "titre": "Ps vita (PCH-2000) : remise en main propre, marque: PlayStation, état: Bon état",
   "uid": "vinted:11195591016",
   "url": "https://www.vinted.fr/items/11195591016",
-  "verifiee": "2026-12-15T16:31:40+00:00"
+  "verifiee": "2026-12-15T19:01:58+00:00"
  },
  {
   "analyse": {
@@ -9803,7 +9803,7 @@
   "titre": "Sony carte mémoire officiel PS Vita 16 giga, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11204771226",
   "url": "https://www.vinted.fr/items/11204771226",
-  "verifiee": "2026-12-15T16:31:38+00:00"
+  "verifiee": "2026-12-15T19:01:55+00:00"
  },
  {
   "analyse": {
@@ -10506,7 +10506,7 @@
   "titre": "Lotto originale Sony PSP 1004 Value Pack, marque: PlayStation, état: Bon état",
   "uid": "vinted:11226693326",
   "url": "https://www.vinted.fr/items/11226693326",
-  "verifiee": "2026-12-15T16:31:30+00:00"
+  "verifiee": "2026-12-15T19:01:48+00:00"
  },
  {
   "analyse": {
@@ -10534,5 +10534,59 @@
   "uid": "vinted:11227042484",
   "url": "https://www.vinted.fr/items/11227042484",
   "verifiee": "2026-12-15T17:01:27+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 53,
+   "feu": true,
+   "frais": 6.5,
+   "marge_eur": 11,
+   "marge_pct": 27,
+   "mediane": 88.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 476,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 65.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-15T19:01:29+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/01_00991_t9kdDjfZX1yQxySKjRMqLtoa/310x430/c9df75a8.webp?s=ad54c1b5caefb508e05ed05f72711e281227f4ed",
+  "prix_total": 41.45,
+  "recherche": "PSP 1000",
+  "source": "vinted",
+  "titre": "PSP 1004 blanca, marque: PlayStation, état: Satisfaisant",
+  "uid": "vinted:11228236574",
+  "url": "https://www.vinted.fr/items/11228236574",
+  "verifiee": "2026-12-15T19:01:33+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 47,
+   "feu": true,
+   "frais": 6.5,
+   "marge_eur": 6,
+   "marge_pct": 13,
+   "mediane": 88.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 476,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 65.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-15T19:01:30+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/01_01c3b_gjteGRCtxK8hWFLSBnkueUHp/310x430/a5dc487b.webp?s=5d50eca86928b097d9c5b32e4650d0cedd4b08cf",
+  "prix_total": 46.6,
+  "recherche": "PSP 1000",
+  "source": "vinted",
+  "titre": "PSP 1004, marque: Sony, état: Bon état",
+  "uid": "vinted:11228292734",
+  "url": "https://www.vinted.fr/items/11228292734",
+  "verifiee": "2026-12-15T19:01:35+00:00"
  }
 ]

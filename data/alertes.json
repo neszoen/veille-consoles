@@ -10761,5 +10761,31 @@
   "titre": "Psp 3004 hs  Cormontreuil 51350",
   "uid": "leboncoin:3330295041",
   "url": "https://www.leboncoin.fr/ad/consoles/3330295041"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 61,
+   "feu": true,
+   "frais": 13.0,
+   "marge_eur": 43,
+   "marge_pct": 64,
+   "mediane": 172.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 493,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 130.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-16T08:01:29+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/06_0228e_HmoXEXvgQoDs2Ee313TrQXQk/310x430/a2468ee0.webp?s=c6b9756ee9711c3efab9384a7ec123191ae51f8f",
+  "prix_total": 67.7,
+  "recherche": "PS Vita",
+  "source": "vinted",
+  "titre": "Playstation vita slim 2000, marque: PlayStation, état: Satisfaisant",
+  "uid": "vinted:11233153984",
+  "url": "https://www.vinted.fr/items/11233153984"
  }
 ]

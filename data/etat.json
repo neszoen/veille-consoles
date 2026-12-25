@@ -28,18 +28,20 @@
  "sante": {
   "label_emmaus": {
    "alerte": false,
-   "dernier_succes": "2026-12-25T16:27+00:00",
+   "dernier_succes": "2026-12-25T21:30+00:00",
    "echecs": 0
   },
   "leboncoin_email": {
    "alerte": false,
-   "dernier_succes": "2026-12-25T16:27+00:00",
+   "dernier_succes": "2026-12-25T21:30+00:00",
    "echecs": 0
   },
   "vinted": {
    "alerte": false,
+   "date": "2026-12-25T21:30+00:00",
    "dernier_succes": "2026-12-25T16:27+00:00",
-   "echecs": 0
+   "derniere_erreur": "Vinted bloque l'accès (protection anti-robot, code 403)",
+   "echecs": 1
   }
  }
 }

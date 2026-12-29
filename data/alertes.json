@@ -1,209 +1,6 @@
 [
  {
   "analyse": {
-   "ecart_pct": 47,
-   "feu": true,
-   "frais": 8.5,
-   "marge_eur": 19,
-   "marge_pct": 36,
-   "mediane": 98.67,
-   "montrer_marge": true,
-   "montrer_score": true,
-   "nb_historique": 258,
-   "pieces": 0,
-   "port_revente": 6,
-   "revente": 85.0,
-   "revente_origine": "watchlist"
-  },
-  "date_alerte": "2026-11-29T12:31:35+00:00",
-  "etat": "fonctionnel",
-  "motif_vendue": "vendue",
-  "photo": "https://images1.vinted.net/t/04_02069_LcMnhJJeDadFT1vmeUXd5RpQ/310x430/6360fa4f.webp?s=5068c74c381b5cb9ba510d0c1943a38cfebf61b7",
-  "prix_total": 51.95,
-  "recherche": "PSP 2000",
-  "source": "vinted",
-  "titre": "PSP Sony slim 2008",
-  "uid": "vinted:11015176623",
-  "url": "https://www.vinted.fr/items/11015176623",
-  "vendue": "2026-12-05T22:01:33+00:00",
-  "verifiee": "2026-12-05T22:01:33+00:00"
- },
- {
-  "analyse": {
-   "ecart_pct": 57,
-   "feu": true,
-   "frais": 10.5,
-   "marge_eur": 42,
-   "marge_pct": 90,
-   "mediane": 109.7,
-   "montrer_marge": true,
-   "montrer_score": true,
-   "nb_historique": 352,
-   "pieces": 0,
-   "port_revente": 6,
-   "revente": 105.0,
-   "revente_origine": "watchlist"
-  },
-  "date_alerte": "2026-11-29T14:31:10+00:00",
-  "etat": "fonctionnel",
-  "motif_vendue": "vendue",
-  "photo": "https://images1.vinted.net/t/04_01cf4_rGcng6e3dzsRkAsshFQvnQFC/310x430/a2480dfd.webp?s=c2bf92b495b04b72b58dfba518d51b2ee9f0780a",
-  "prix_total": 46.7,
-  "recherche": "PSP 3000",
-  "source": "vinted",
-  "titre": "Console Psp 3000 bianca",
-  "uid": "vinted:11017562098",
-  "url": "https://www.vinted.fr/items/11017562098",
-  "vendue": "2026-11-29T17:01:49+00:00",
-  "verifiee": "2026-11-29T17:01:49+00:00"
- },
- {
-  "analyse": {
-   "ecart_pct": 49,
-   "feu": true,
-   "frais": 10.5,
-   "marge_eur": 32,
-   "marge_pct": 58,
-   "mediane": 109.7,
-   "montrer_marge": true,
-   "montrer_score": true,
-   "nb_historique": 353,
-   "pieces": 0,
-   "port_revente": 6,
-   "revente": 105.0,
-   "revente_origine": "watchlist"
-  },
-  "date_alerte": "2026-11-29T15:01:24+00:00",
-  "etat": "fonctionnel",
-  "motif_vendue": "vendue",
-  "photo": "https://images1.vinted.net/t/06_0256d_XCYTqcoYgWUyv4RXs2b1mbLt/310x430/868c349a.webp?s=3a66272cc2bce1c13dd2fa3f2198b6f3cf8609f9",
-  "prix_total": 56.15,
-  "recherche": "PSP 3000",
-  "source": "vinted",
-  "titre": "Lot Sony PSP-3004 noire + chargeur + 3 jeux – Sans batterie ni cache",
-  "uid": "vinted:11018293450",
-  "url": "https://www.vinted.fr/items/11018293450",
-  "vendue": "2026-11-29T17:31:28+00:00",
-  "verifiee": "2026-11-29T17:31:28+00:00"
- },
- {
-  "analyse": {
-   "ecart_pct": 39,
-   "feu": false,
-   "frais": 13.0,
-   "marge_eur": 12,
-   "marge_pct": 12,
-   "mediane": 162.2,
-   "montrer_marge": true,
-   "montrer_score": true,
-   "nb_historique": 491,
-   "pieces": 0,
-   "port_revente": 6,
-   "revente": 130.0,
-   "revente_origine": "watchlist"
-  },
-  "date_alerte": "2026-11-29T15:01:31+00:00",
-  "etat": "inconnu",
-  "motif_vendue": "vendue",
-  "photo": "https://images1.vinted.net/t/05_00b09_j51dGDaQ958up9K8TfS698Mt/310x430/da33bd9f.webp?s=fe4fbff3a3f1639795fc8eff62d9b62e9987b228",
-  "prix_total": 99.2,
-  "recherche": "PS Vita",
-  "source": "vinted",
-  "titre": "Sony PS Vita oled",
-  "uid": "vinted:11018149270",
-  "url": "https://www.vinted.fr/items/11018149270",
-  "vendue": "2026-11-29T17:31:31+00:00",
-  "verifiee": "2026-11-29T17:31:31+00:00"
- },
- {
-  "analyse": {
-   "ecart_pct": 62,
-   "feu": true,
-   "frais": 10.5,
-   "marge_eur": 32,
-   "marge_pct": 77,
-   "mediane": 109.7,
-   "montrer_marge": true,
-   "montrer_score": false,
-   "nb_historique": 354,
-   "pieces": 15.0,
-   "port_revente": 6,
-   "revente": 105.0,
-   "revente_origine": "watchlist"
-  },
-  "date_alerte": "2026-11-29T17:01:20+00:00",
-  "etat": "hs",
-  "motif_vendue": "retiree",
-  "photo": "https://images1.vinted.net/t/06_002b5_Aq4wAzDcppkF4hUdYChzG5fX/310x430/125f3fac.webp?s=689a3a65b55f6e0c3301b9b156aa378a6fb6c580",
-  "prix_total": 41.45,
-  "recherche": "PSP 3000",
-  "source": "vinted",
-  "titre": "PSP 3000",
-  "uid": "vinted:11020334661",
-  "url": "https://www.vinted.fr/items/11020334661",
-  "vendue": "2026-12-03T23:31:32+00:00",
-  "verifiee": "2026-12-03T23:31:32+00:00"
- },
- {
-  "analyse": {
-   "ecart_pct": 29,
-   "feu": false,
-   "frais": 10.5,
-   "marge_eur": 10,
-   "marge_pct": 13,
-   "mediane": 109.7,
-   "montrer_marge": true,
-   "montrer_score": true,
-   "nb_historique": 358,
-   "pieces": 0,
-   "port_revente": 6,
-   "revente": 105.0,
-   "revente_origine": "watchlist"
-  },
-  "date_alerte": "2026-11-29T17:31:18+00:00",
-  "etat": "fonctionnel",
-  "motif_vendue": "vendue",
-  "photo": "https://images1.vinted.net/t/05_01d76_YdfQPhLzsL6RTQMe5UwThYyV/310x430/8476bb72.webp?s=98e9d9eb00c25da33ad47a66edd958081d4b6e94",
-  "prix_total": 78.2,
-  "recherche": "PSP 3000",
-  "source": "vinted",
-  "titre": "PSP 3000",
-  "uid": "vinted:11021229880",
-  "url": "https://www.vinted.fr/items/11021229880",
-  "vendue": "2026-11-29T22:01:53+00:00",
-  "verifiee": "2026-11-29T22:01:53+00:00"
- },
- {
-  "analyse": {
-   "ecart_pct": 29,
-   "feu": false,
-   "frais": 10.5,
-   "marge_eur": 10,
-   "marge_pct": 13,
-   "mediane": 109.7,
-   "montrer_marge": true,
-   "montrer_score": true,
-   "nb_historique": 360,
-   "pieces": 0,
-   "port_revente": 6,
-   "revente": 105.0,
-   "revente_origine": "watchlist"
-  },
-  "date_alerte": "2026-11-29T17:31:21+00:00",
-  "etat": "inconnu",
-  "motif_vendue": "vendue",
-  "photo": "https://images1.vinted.net/t/04_02379_AAP9UBXhdhzD1Adff2cy5gfe/310x430/d5eff1ae.webp?s=db360edc336ac63f9b36c6850a694bff316f3f7e",
-  "prix_total": 78.2,
-  "recherche": "PSP 3000",
-  "source": "vinted",
-  "titre": "Psp slim 3004",
-  "uid": "vinted:11020723832",
-  "url": "https://www.vinted.fr/items/11020723832",
-  "vendue": "2026-12-06T17:01:41+00:00",
-  "verifiee": "2026-12-06T17:01:41+00:00"
- },
- {
-  "analyse": {
    "ecart_pct": 67,
    "feu": true,
    "frais": 10.5,
@@ -336,6 +133,7 @@
   },
   "date_alerte": "2026-11-29T21:01:20+00:00",
   "etat": "fonctionnel",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/03_00dd5_MbwF25S4D7KvqbWoaK4PSnqt/310x430/a2aaecb5.webp?s=c826b0057c2258ef96a5be70c701da035f44b810",
   "prix_total": 57.2,
   "recherche": "PSP 2000",
@@ -343,7 +141,8 @@
   "titre": "psp 2000",
   "uid": "vinted:11024643200",
   "url": "https://www.vinted.fr/items/11024643200",
-  "verifiee": "2026-12-20T19:33:12+00:00"
+  "vendue": "2026-12-29T17:53:57+00:00",
+  "verifiee": "2026-12-29T17:53:57+00:00"
  },
  {
   "analyse": {
@@ -2566,7 +2365,7 @@
   "titre": "Anbernic RG Vita Nera + Scatola Originale - Console Retro Portatile, marque: Anbernic, état: Bon état",
   "uid": "vinted:11094456980",
   "url": "https://www.vinted.fr/items/11094456980",
-  "verifiee": "2026-12-18T11:08:19+00:00"
+  "verifiee": "2026-12-29T17:53:28+00:00"
  },
  {
   "analyse": {
@@ -2852,7 +2651,7 @@
   "titre": "PlayStation Psp 1004, marque: PlayStation, état: Satisfaisant",
   "uid": "vinted:11107976329",
   "url": "https://www.vinted.fr/items/11107976329",
-  "verifiee": "2026-12-20T19:32:36+00:00"
+  "verifiee": "2026-12-29T17:53:49+00:00"
  },
  {
   "analyse": {
@@ -2988,6 +2787,7 @@
   },
   "date_alerte": "2026-12-06T18:01:21+00:00",
   "etat": "inconnu",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/01_00a00_Zm3ukETCFVxUHTE77kiN1kGD/310x430/c70eb1ff.webp?s=bf5706537664f9d75abfc0eff5860b562de116ed",
   "prix_total": 78.2,
   "recherche": "PSP 3000",
@@ -2995,7 +2795,8 @@
   "titre": "Sony PSP 3000 Argent Silver – Sans batterie ni chargeur, marque: Sony, état: Bon état",
   "uid": "vinted:11113778709",
   "url": "https://www.vinted.fr/items/11113778709",
-  "verifiee": "2026-12-18T11:08:17+00:00"
+  "vendue": "2026-12-29T17:53:26+00:00",
+  "verifiee": "2026-12-29T17:53:26+00:00"
  },
  {
   "analyse": {
@@ -3015,6 +2816,7 @@
   },
   "date_alerte": "2026-12-06T18:31:13+00:00",
   "etat": "inconnu",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/04_014bd_WtqpCim2iqv66pH2XybcvqbH/310x430/3a250317.webp?s=fe891485b688d9131ecc5a6bec6469e14920c964",
   "prix_total": 57.2,
   "recherche": "PSP 3000",
@@ -3022,7 +2824,8 @@
   "titre": "Psp 3004, marque: PlayStation, état: Bon état",
   "uid": "vinted:11113899809",
   "url": "https://www.vinted.fr/items/11113899809",
-  "verifiee": "2026-12-20T19:33:19+00:00"
+  "vendue": "2026-12-29T17:54:01+00:00",
+  "verifiee": "2026-12-29T17:54:01+00:00"
  },
  {
   "analyse": {
@@ -3452,7 +3255,7 @@
   "titre": "Sony PSP 2004 Slim Blanca – Funciona, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11129349993",
   "url": "https://www.vinted.fr/items/11129349993",
-  "verifiee": "2026-12-20T19:32:34+00:00"
+  "verifiee": "2026-12-29T17:53:47+00:00"
  },
  {
   "analyse": {
@@ -3611,6 +3414,7 @@
   },
   "date_alerte": "2026-12-08T13:31:19+00:00",
   "etat": "inconnu",
+  "motif_vendue": "retiree",
   "photo": "https://images1.vinted.net/t/04_0057c_HEL5PPYmSPrD7kmpXk7iQ7tk/310x430/ac55a0dd.webp?s=5c95828aed6afec0722081a494cae0c175117849",
   "prix_total": 51.95,
   "recherche": "PSP 2000",
@@ -3618,7 +3422,8 @@
   "titre": "PSP Slim & Lite 2004, marque: PlayStation, état: Satisfaisant",
   "uid": "vinted:11136939798",
   "url": "https://www.vinted.fr/items/11136939798",
-  "verifiee": "2026-12-18T21:04:21+00:00"
+  "vendue": "2026-12-29T17:53:34+00:00",
+  "verifiee": "2026-12-29T17:53:34+00:00"
  },
  {
   "analyse": {
@@ -5139,7 +4944,7 @@
   "titre": "Console PSP 2004 + chargeur, marque: Sony, état: Très bon état",
   "uid": "vinted:11200671504",
   "url": "https://www.vinted.fr/items/11200671504",
-  "verifiee": "2026-12-18T21:04:26+00:00"
+  "verifiee": "2026-12-29T17:53:37+00:00"
  },
  {
   "analyse": {
@@ -5932,6 +5737,7 @@
   },
   "date_alerte": "2026-12-15T16:31:28+00:00",
   "etat": "inconnu",
+  "motif_vendue": "retiree",
   "photo": "https://images1.vinted.net/t/06_00726_nbYZub8djbqRRRouXgD4pnD4/310x430/ed92d6d3.webp?s=a6065218dc6293431bc956bb2eb7205e4fb09dde",
   "prix_total": 46.7,
   "recherche": "PSP 1000",
@@ -5939,7 +5745,8 @@
   "titre": "Lotto originale Sony PSP 1004 Value Pack, marque: PlayStation, état: Bon état",
   "uid": "vinted:11226693326",
   "url": "https://www.vinted.fr/items/11226693326",
-  "verifiee": "2026-12-20T19:33:16+00:00"
+  "vendue": "2026-12-29T17:53:59+00:00",
+  "verifiee": "2026-12-29T17:53:59+00:00"
  },
  {
   "analyse": {
@@ -5966,7 +5773,7 @@
   "titre": "PSP trasparent shell (2004), marque: PlayStation, état: Très bon état",
   "uid": "vinted:11227042484",
   "url": "https://www.vinted.fr/items/11227042484",
-  "verifiee": "2026-12-20T19:33:09+00:00"
+  "verifiee": "2026-12-29T17:53:54+00:00"
  },
  {
   "analyse": {
@@ -6503,6 +6310,7 @@
   },
   "date_alerte": "2026-12-16T19:01:33+00:00",
   "etat": "inconnu",
+  "motif_vendue": "retiree",
   "photo": "https://images1.vinted.net/t/06_004ce_hpA2eYU23N77BDhCi36N4hFf/310x430/4ac3a09a.webp?s=5b10ccf109e0d15b98423d85edd6049e41fccda8",
   "prix_total": 46.6,
   "recherche": "PSP 1000",
@@ -6510,7 +6318,8 @@
   "titre": "PSP 1004, marque: PlayStation, état: Bon état",
   "uid": "vinted:11239507602",
   "url": "https://www.vinted.fr/items/11239507602",
-  "verifiee": "2026-12-18T21:04:17+00:00"
+  "vendue": "2026-12-29T17:53:30+00:00",
+  "verifiee": "2026-12-29T17:53:30+00:00"
  },
  {
   "analyse": {
@@ -6595,7 +6404,7 @@
   "titre": "Sony psp pions black psp 2004 pb, marque: Sony, état: Bon état",
   "uid": "vinted:11250633301",
   "url": "https://www.vinted.fr/items/11250633301",
-  "verifiee": "2026-12-20T19:32:45+00:00"
+  "verifiee": "2026-12-29T17:53:52+00:00"
  },
  {
   "analyse": {
@@ -6642,6 +6451,7 @@
   },
   "date_alerte": "2026-12-18T11:07:56+00:00",
   "etat": "fonctionnel",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/01_02614_VoAZAfQS1TfqCvVC2E2ZTgwy/310x430/208548ed.webp?s=7b475d0a7caf80aff726d2d27eb13838c86b56d1",
   "prix_total": 41.45,
   "recherche": "PSP 1000",
@@ -6649,7 +6459,8 @@
   "titre": "Psp 1004, marque: Sony, état: Bon état",
   "uid": "vinted:11254228075",
   "url": "https://www.vinted.fr/items/11254228075",
-  "verifiee": "2026-12-18T21:04:19+00:00"
+  "vendue": "2026-12-29T17:53:32+00:00",
+  "verifiee": "2026-12-29T17:53:32+00:00"
  },
  {
   "analyse": {
@@ -6754,6 +6565,7 @@
   },
   "date_alerte": "2026-12-20T19:32:15+00:00",
   "etat": "hs",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/01_0177e_kcZ7WtSShTueDhUa2vg36qht/310x430/59eba71c.webp?s=f5f98b7b78208168a5da7a67157385101d395fee",
   "prix_total": 36.1,
   "recherche": "PSP 3000",
@@ -6761,7 +6573,8 @@
   "titre": "Psp 3004, marque: PlayStation, état: Satisfaisant",
   "uid": "vinted:11278039671",
   "url": "https://www.vinted.fr/items/11278039671",
-  "verifiee": "2026-12-20T19:32:20+00:00"
+  "vendue": "2026-12-29T17:53:39+00:00",
+  "verifiee": "2026-12-29T17:53:39+00:00"
  },
  {
   "analyse": {
@@ -6788,7 +6601,7 @@
   "titre": "Console Sony PSP 3004 Piano Black Slim & Lite Fonctionnelle, marque: PlayStation, état: Satisfaisant",
   "uid": "vinted:11277960197",
   "url": "https://www.vinted.fr/items/11277960197",
-  "verifiee": "2026-12-20T19:32:22+00:00"
+  "verifiee": "2026-12-29T17:53:42+00:00"
  },
  {
   "analyse": {
@@ -6815,7 +6628,7 @@
   "titre": "Sony PSP 2004 Black + Cartão 1GB - A funcionar, marque: PlayStation, état: Très bon état",
   "uid": "vinted:11275485155",
   "url": "https://www.vinted.fr/items/11275485155",
-  "verifiee": "2026-12-20T19:32:24+00:00"
+  "verifiee": "2026-12-29T17:53:44+00:00"
  },
  {
   "analyse": {
@@ -6942,13 +6755,16 @@
   },
   "date_alerte": "2026-12-25T16:27:47+00:00",
   "etat": "fonctionnel",
+  "motif_vendue": "vendue",
   "photo": "https://images1.vinted.net/t/02_0267f_v3gNCuWPd9z8CH1oqHEeqnkT/310x430/74c25183.webp?s=0749edfc89ed3ed4691a9b0eebe7ca43df281985",
   "prix_total": 72.95,
   "recherche": "PSP 3000",
   "source": "vinted",
   "titre": "Sony PSP-3004 Nera Funzionante + Batteria, Cavo e Memory Stick 2GB, marque: Sony, état: Très bon état",
   "uid": "vinted:11312996478",
-  "url": "https://www.vinted.fr/items/11312996478"
+  "url": "https://www.vinted.fr/items/11312996478",
+  "vendue": "2026-12-29T17:53:00+00:00",
+  "verifiee": "2026-12-29T17:53:00+00:00"
  },
  {
   "analyse": {
@@ -6974,7 +6790,8 @@
   "source": "vinted",
   "titre": "Psp 3000 perle, marque: PlayStation, état: Bon état",
   "uid": "vinted:11308894356",
-  "url": "https://www.vinted.fr/items/11308894356"
+  "url": "https://www.vinted.fr/items/11308894356",
+  "verifiee": "2026-12-29T17:53:03+00:00"
  },
  {
   "analyse": {
@@ -7001,5 +6818,191 @@
   "titre": "Sony PSP-1004 Console PlayS...  Toul 54200",
   "uid": "leboncoin:3335260305",
   "url": "https://www.leboncoin.fr/ad/consoles/3335260305"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 59,
+   "feu": true,
+   "frais": 6.5,
+   "marge_eur": 16,
+   "marge_pct": 45,
+   "mediane": 88.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 474,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 65.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-29T17:52:47+00:00",
+  "etat": "inconnu",
+  "photo": "https://images1.vinted.net/t/05_0174a_rVYbRYcSpxnviPjZ4tchAxm7/310x430/638f2f09.webp?s=537b1d3356d937f79d1e351f81142699610b1a2c",
+  "prix_total": 36.2,
+  "recherche": "PSP 1000",
+  "source": "vinted",
+  "titre": "Psp 1004 (da ripristinare), marque: PlayStation, état: Bon état",
+  "uid": "vinted:11358031107",
+  "url": "https://www.vinted.fr/items/11358031107",
+  "verifiee": "2026-12-29T17:53:06+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 48,
+   "feu": true,
+   "frais": 10.5,
+   "marge_eur": 31,
+   "marge_pct": 55,
+   "mediane": 109.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 468,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 105.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-29T17:52:49+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/06_016cf_fE7tqe1amtjtzoxddXKk4zu5/310x430/d3c0728e.webp?s=d82cf443149a2cb14c0ae2161692fd74992f23e7",
+  "prix_total": 57.2,
+  "recherche": "PSP 3000",
+  "source": "vinted",
+  "titre": "Psp sony E 3004, marque: Sony, état: Bon état",
+  "uid": "vinted:11358479664",
+  "url": "https://www.vinted.fr/items/11358479664",
+  "verifiee": "2026-12-29T17:53:08+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 53,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 24,
+   "marge_pct": 51,
+   "mediane": 99.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 464,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-29T17:52:50+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/01_01416_K5BxoYqdXxVkKkGeqJfxCn8V/310x430/8be91d85.webp?s=add4d26cf8d85d98d59ffecfac636794274d3892",
+  "prix_total": 46.6,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "Psp 2003 slim, marque: PlayStation, état: Bon état",
+  "uid": "vinted:11356631832",
+  "url": "https://www.vinted.fr/items/11356631832",
+  "verifiee": "2026-12-29T17:53:10+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 46,
+   "feu": true,
+   "frais": 13.0,
+   "marge_eur": 17,
+   "marge_pct": 18,
+   "mediane": 172.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 497,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 130.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-29T17:52:52+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/01_00543_BUnLa2xdzsWsnjNSpa5Ug32u/310x430/00e72915.webp?s=b296e32d7babb2a29e0f93ef107fd5f78c236d5e",
+  "prix_total": 93.95,
+  "recherche": "PS Vita",
+  "source": "vinted",
+  "titre": "PlayStation vita, marque: PlayStation, état: Très bon état",
+  "uid": "vinted:11361267739",
+  "url": "https://www.vinted.fr/items/11361267739",
+  "verifiee": "2026-12-29T17:53:13+00:00"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 43,
+   "feu": true,
+   "frais": 13.0,
+   "marge_eur": 13,
+   "marge_pct": 13,
+   "mediane": 172.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 497,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 130.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-29T17:52:53+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/05_0115f_jcdsrjyW1D57j8rptPRpkAbj/310x430/b3c4d1a1.webp?s=5896725e99ff7b3f649abdd468e1d9ee47d376d4",
+  "prix_total": 98.15,
+  "recherche": "PS Vita",
+  "source": "vinted",
+  "titre": "PS Vita PCH-2003, marque: PlayStation, état: Bon état",
+  "uid": "vinted:11361123706",
+  "url": "https://www.vinted.fr/items/11361123706"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 43,
+   "feu": true,
+   "frais": 13.0,
+   "marge_eur": 12,
+   "marge_pct": 12,
+   "mediane": 172.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 497,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 130.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-29T17:52:55+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/03_00b0a_v3v8WYJTjEwaHFA6AMZSb4vR/310x430/58214c8e.webp?s=e528b82c5da78b70d7b55b6d0f0b9c0d6874d407",
+  "prix_total": 99.19,
+  "recherche": "PS Vita",
+  "source": "vinted",
+  "titre": "Lot PS Vita Slim PCH-2016 + 8 Go + FIFA Football + Accessoires Bigben & Hama, marque: PlayStation, état: Bon état",
+  "uid": "vinted:11330344994",
+  "url": "https://www.vinted.fr/items/11330344994"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 42,
+   "feu": true,
+   "frais": 8.5,
+   "marge_eur": 13,
+   "marge_pct": 23,
+   "mediane": 99.2,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 464,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 85.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-29T17:52:58+00:00",
+  "etat": "fonctionnel",
+  "photo": "https://images1.vinted.net/t/03_012c3_b66ok5bVFD3onvfEEd2SPqRy/310x430/34a947ec.webp?s=f23fde71fbc153f319de64ae1572672849aa7fbc",
+  "prix_total": 57.2,
+  "recherche": "PSP 2000",
+  "source": "vinted",
+  "titre": "Psp 2004, marque: PlayStation, état: Bon état",
+  "uid": "vinted:11357524227",
+  "url": "https://www.vinted.fr/items/11357524227"
  }
 ]

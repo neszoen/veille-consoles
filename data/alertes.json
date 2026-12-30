@@ -6801,5 +6801,31 @@
   "titre": "Psp 2004, marque: PlayStation, état: Bon état",
   "uid": "vinted:11357524227",
   "url": "https://www.vinted.fr/items/11357524227"
+ },
+ {
+  "analyse": {
+   "ecart_pct": 57,
+   "feu": true,
+   "frais": 6.5,
+   "marge_eur": 14,
+   "marge_pct": 38,
+   "mediane": 88.7,
+   "montrer_marge": true,
+   "montrer_score": true,
+   "nb_historique": 474,
+   "pieces": 0,
+   "port_revente": 6,
+   "revente": 65.0,
+   "revente_origine": "watchlist"
+  },
+  "date_alerte": "2026-12-30T11:44:46+00:00",
+  "etat": "inconnu",
+  "photo": "https://img8.leboncoin.fr/emailing/search/chip-livraison-2x.png",
+  "prix_total": 38.0,
+  "recherche": "PSP 1000",
+  "source": "leboncoin",
+  "titre": "Psp 1004  Viocourt 88170",
+  "uid": "leboncoin:3337447788",
+  "url": "https://www.leboncoin.fr/ad/consoles/3337447788"
  }
 ]
